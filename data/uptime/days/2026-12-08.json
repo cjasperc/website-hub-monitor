@@ -2,35 +2,38 @@
  "date": "2026-12-08",
  "sites": {
   "payroll-protect": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "ms": [
     745,
     717,
     646,
-    458
+    458,
+    600
    ],
    "fails": []
   },
   "foundry": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "ms": [
     418,
     310,
     173,
-    195
+    195,
+    247
    ],
    "fails": []
   },
   "puure-digital": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "ms": [
     586,
     560,
     409,
-    575
+    575,
+    516
    ],
    "fails": []
   }
