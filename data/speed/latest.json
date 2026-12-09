@@ -1,14 +1,14 @@
 {
- "date": "2026-12-08",
- "startedAt": "2026-12-08T08:41:35.908Z",
- "finishedAt": "2026-12-08T08:46:20.364Z",
+ "date": "2026-12-09",
+ "startedAt": "2026-12-09T05:27:09.451Z",
+ "finishedAt": "2026-12-09T05:31:43.438Z",
  "request": null,
  "files": [
-  "data/speed/2026-12-08/payroll-protect_home_mobile.json",
-  "data/speed/2026-12-08/payroll-protect_home_desktop.json",
-  "data/speed/2026-12-08/foundry_home_mobile.json",
-  "data/speed/2026-12-08/foundry_home_desktop.json",
-  "data/speed/2026-12-08/puure-digital_home_mobile.json",
-  "data/speed/2026-12-08/puure-digital_home_desktop.json"
+  "data/speed/2026-12-09/payroll-protect_home_mobile.json",
+  "data/speed/2026-12-09/payroll-protect_home_desktop.json",
+  "data/speed/2026-12-09/foundry_home_mobile.json",
+  "data/speed/2026-12-09/foundry_home_desktop.json",
+  "data/speed/2026-12-09/puure-digital_home_mobile.json",
+  "data/speed/2026-12-09/puure-digital_home_desktop.json"
  ]
 }

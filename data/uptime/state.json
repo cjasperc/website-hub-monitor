@@ -7,9 +7,9 @@
    "incidents": [],
    "name": "PayRoll Protect",
    "url": "https://payrollprotect.co.uk/",
-   "lastCheck": "2026-12-09T05:26:50.812Z",
+   "lastCheck": "2026-12-09T05:31:43.513Z",
    "lastStatus": 200,
-   "lastMs": 718,
+   "lastMs": 430,
    "lastError": "",
    "firstFailAt": null
   },
@@ -20,9 +20,9 @@
    "incidents": [],
    "name": "Foundry",
    "url": "https://sienna-camel-377697.hostingersite.com/",
-   "lastCheck": "2026-12-09T05:26:50.812Z",
+   "lastCheck": "2026-12-09T05:31:43.513Z",
    "lastStatus": 200,
-   "lastMs": 337,
+   "lastMs": 222,
    "lastError": "",
    "firstFailAt": null
   },
@@ -33,12 +33,12 @@
    "incidents": [],
    "name": "Puure Digital",
    "url": "https://puuredigital.co.uk/",
-   "lastCheck": "2026-12-09T05:26:50.812Z",
+   "lastCheck": "2026-12-09T05:31:43.513Z",
    "lastStatus": 200,
-   "lastMs": 584,
+   "lastMs": 449,
    "lastError": "",
    "firstFailAt": null
   }
  },
- "updatedAt": "2026-12-09T05:26:50.812Z"
+ "updatedAt": "2026-12-09T05:31:43.513Z"
 }
