@@ -1,11 +1,11 @@
 {
  "date": "2026-12-09",
- "checkedAt": "2026-12-09T05:27:07.749Z",
+ "checkedAt": "2026-12-09T18:51:05.207Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
     "validTo": "2027-02-02T11:30:00.000Z",
-    "daysLeft": 55,
+    "daysLeft": 54,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -25,7 +25,7 @@
   "foundry": {
    "ssl": {
     "validTo": "2027-02-04T12:52:22.000Z",
-    "daysLeft": 57,
+    "daysLeft": 56,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -45,7 +45,7 @@
   "puure-digital": {
    "ssl": {
     "validTo": "2027-03-03T11:58:26.000Z",
-    "daysLeft": 84,
+    "daysLeft": 83,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
