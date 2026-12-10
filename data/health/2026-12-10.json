@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-10",
+ "checkedAt": "2026-12-10T08:28:36.048Z",
+ "sites": {
+  "payroll-protect": {
+   "ssl": {
+    "validTo": "2027-02-02T11:30:00.000Z",
+    "daysLeft": 54,
+    "issuer": "Let's Encrypt"
+   },
+   "status": 200,
+   "headers": {
+    "hsts": true,
+    "csp": true,
+    "nosniff": true,
+    "frame": true,
+    "referrer": true
+   },
+   "server": "LiteSpeed",
+   "httpsRedirect": true,
+   "robots": 200,
+   "sitemap": 200,
+   "xRobots": ""
+  },
+  "foundry": {
+   "ssl": {
+    "validTo": "2027-02-04T12:52:22.000Z",
+    "daysLeft": 56,
+    "issuer": "Let's Encrypt"
+   },
+   "status": 200,
+   "headers": {
+    "hsts": false,
+    "csp": true,
+    "nosniff": true,
+    "frame": true,
+    "referrer": true
+   },
+   "server": "hcdn",
+   "httpsRedirect": true,
+   "robots": 200,
+   "sitemap": 200,
+   "xRobots": "noindex, nofollow"
+  },
+  "puure-digital": {
+   "ssl": {
+    "validTo": "2027-03-03T11:58:26.000Z",
+    "daysLeft": 83,
+    "issuer": "Let's Encrypt"
+   },
+   "status": 200,
+   "headers": {
+    "hsts": false,
+    "csp": true,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
+   },
+   "server": "LiteSpeed",
+   "httpsRedirect": true,
+   "robots": 200,
+   "sitemap": 200,
+   "xRobots": ""
+  }
+ }
+}
