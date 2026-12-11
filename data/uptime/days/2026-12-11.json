@@ -2,34 +2,52 @@
  "date": "2026-12-11",
  "sites": {
   "payroll-protect": {
-   "checks": 3,
+   "checks": 4,
    "up": 3,
    "ms": [
     732,
     621,
     673
    ],
-   "fails": []
+   "fails": [
+    {
+     "at": "2026-12-11T21:54:05.357Z",
+     "status": 0,
+     "error": "UND_ERR_CONNECT_TIMEOUT"
+    }
+   ]
   },
   "foundry": {
-   "checks": 3,
+   "checks": 4,
    "up": 3,
    "ms": [
     289,
     353,
     236
    ],
-   "fails": []
+   "fails": [
+    {
+     "at": "2026-12-11T21:54:05.357Z",
+     "status": 0,
+     "error": "ETIMEDOUT"
+    }
+   ]
   },
   "puure-digital": {
-   "checks": 3,
+   "checks": 4,
    "up": 3,
    "ms": [
     2566,
     590,
     485
    ],
-   "fails": []
+   "fails": [
+    {
+     "at": "2026-12-11T21:54:05.357Z",
+     "status": 0,
+     "error": "UND_ERR_CONNECT_TIMEOUT"
+    }
+   ]
   }
  }
 }
