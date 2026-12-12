@@ -1,0 +1,166 @@
+{
+ "checkedAt": "2026-12-12T09:26:24.180Z",
+ "lighthouse": "13.6.0",
+ "finalUrl": "https://puuredigital.co.uk/",
+ "speed": 86,
+ "accessibility": 89,
+ "best_practices": 100,
+ "seo": 100,
+ "fcp_s": 2.76,
+ "lcp_s": 2.76,
+ "si_s": 6.08,
+ "tbt_ms": 0,
+ "cls": 0,
+ "payload_kib": 85211,
+ "requests": 45,
+ "fix_first": "Render-blocking requests",
+ "fix_saving": "660 ms",
+ "opportunities": [
+  {
+   "id": "render-blocking-insight",
+   "title": "Render-blocking requests",
+   "saving": "660 ms"
+  },
+  {
+   "id": "image-delivery-insight",
+   "title": "Improve image delivery",
+   "saving": "1,967 KiB"
+  },
+  {
+   "id": "cache-insight",
+   "title": "Use efficient cache lifetimes",
+   "saving": "427 KiB"
+  },
+  {
+   "id": "unused-css-rules",
+   "title": "Reduce unused CSS",
+   "saving": "13 KiB"
+  },
+  {
+   "id": "unminified-css",
+   "title": "Minify CSS",
+   "saving": "5 KiB"
+  }
+ ],
+ "seo_issues": "",
+ "lcp_element": "<p class=\"hero-sub\">",
+ "heaviest": [
+  {
+   "file": "ad-tuffstuff.mp4",
+   "count": 1,
+   "kib": 21497
+  },
+  {
+   "file": "ad-diamond-winners.mp4",
+   "count": 3,
+   "kib": 17553
+  },
+  {
+   "file": "hero video 1 v2 compressed.mp4",
+   "count": 1,
+   "kib": 10544
+  },
+  {
+   "file": "ad-tom.mp4",
+   "count": 3,
+   "kib": 9223
+  },
+  {
+   "file": "ad-btf.mp4",
+   "count": 3,
+   "kib": 7383
+  }
+ ],
+ "failing": {
+  "performance": [
+   {
+    "id": "cache-insight",
+    "title": "Use efficient cache lifetimes",
+    "display": "Est savings of 427 KiB"
+   },
+   {
+    "id": "image-delivery-insight",
+    "title": "Improve image delivery",
+    "display": "Est savings of 1,967 KiB"
+   },
+   {
+    "id": "network-dependency-tree-insight",
+    "title": "Network dependency tree",
+    "display": ""
+   },
+   {
+    "id": "render-blocking-insight",
+    "title": "Render-blocking requests",
+    "display": "Est savings of 660 ms"
+   },
+   {
+    "id": "unminified-css",
+    "title": "Minify CSS",
+    "display": "Est savings of 5 KiB"
+   },
+   {
+    "id": "unused-css-rules",
+    "title": "Reduce unused CSS",
+    "display": "Est savings of 13 KiB"
+   },
+   {
+    "id": "total-byte-weight",
+    "title": "Avoid enormous network payloads",
+    "display": "Total size was 85,211 KiB"
+   },
+   {
+    "id": "mainthread-work-breakdown",
+    "title": "Minimize main-thread work",
+    "display": "2.8 s"
+   },
+   {
+    "id": "unsized-images",
+    "title": "Image elements do not have explicit `width` and `height`",
+    "display": ""
+   },
+   {
+    "id": "bf-cache",
+    "title": "Page prevented back/forward cache restoration",
+    "display": "1 failure reason"
+   }
+  ],
+  "accessibility": [
+   {
+    "id": "aria-hidden-focus",
+    "title": "`[aria-hidden=\"true\"]` elements contain focusable descendents",
+    "display": ""
+   },
+   {
+    "id": "color-contrast",
+    "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+    "display": ""
+   },
+   {
+    "id": "heading-order",
+    "title": "Heading elements are not in a sequentially-descending order",
+    "display": ""
+   },
+   {
+    "id": "landmark-one-main",
+    "title": "Document does not have a main landmark.",
+    "display": ""
+   }
+  ],
+  "best-practices": [],
+  "seo": []
+ },
+ "siteId": "puure-digital",
+ "site": "Puure Digital",
+ "page": "Home",
+ "pageKey": "home",
+ "url": "https://puuredigital.co.uk/",
+ "device": "mobile",
+ "request": null,
+ "status": "ok",
+ "runs": [
+  86,
+  86,
+  87
+ ],
+ "note": ""
+}
