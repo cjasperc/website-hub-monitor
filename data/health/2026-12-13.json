@@ -1,0 +1,60 @@
+{
+ "date": "2026-12-13",
+ "checkedAt": "2026-12-13T01:25:03.364Z",
+ "sites": {
+  "payroll-protect": {
+   "ssl": {
+    "error": "Timed out"
+   },
+   "status": 0,
+   "headers": {
+    "hsts": false,
+    "csp": false,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
+   },
+   "server": "",
+   "httpsRedirect": false,
+   "robots": 0,
+   "sitemap": 0,
+   "xRobots": ""
+  },
+  "foundry": {
+   "ssl": {
+    "error": "ETIMEDOUT"
+   },
+   "status": 0,
+   "headers": {
+    "hsts": false,
+    "csp": false,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
+   },
+   "server": "",
+   "httpsRedirect": false,
+   "robots": 0,
+   "sitemap": 0,
+   "xRobots": ""
+  },
+  "puure-digital": {
+   "ssl": {
+    "error": "Timed out"
+   },
+   "status": 0,
+   "headers": {
+    "hsts": false,
+    "csp": false,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
+   },
+   "server": "",
+   "httpsRedirect": false,
+   "robots": 0,
+   "sitemap": 0,
+   "xRobots": ""
+  }
+ }
+}

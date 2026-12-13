@@ -1,0 +1,12 @@
+{
+ "siteId": "foundry",
+ "site": "Foundry",
+ "page": "Home (staging)",
+ "pageKey": "home",
+ "url": "https://sienna-camel-377697.hostingersite.com/",
+ "device": "mobile",
+ "request": null,
+ "status": "error",
+ "checkedAt": "2026-12-13T01:46:13.442Z",
+ "note": "Runtime error encountered: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)"
+}
