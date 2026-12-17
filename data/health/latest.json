@@ -1,11 +1,11 @@
 {
  "date": "2026-12-17",
- "checkedAt": "2026-12-17T00:38:14.636Z",
+ "checkedAt": "2026-12-17T11:36:44.867Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
     "validTo": "2027-02-02T11:30:00.000Z",
-    "daysLeft": 47,
+    "daysLeft": 46,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
