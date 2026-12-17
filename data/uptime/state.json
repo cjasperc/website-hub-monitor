@@ -3,42 +3,42 @@
   "payroll-protect": {
    "status": "up",
    "since": "2026-11-13T14:30:28.716Z",
-   "fails": 0,
+   "fails": 1,
    "incidents": [],
    "name": "PayRoll Protect",
    "url": "https://payrollprotect.co.uk/",
-   "lastCheck": "2026-12-17T12:51:57.156Z",
-   "lastStatus": 200,
-   "lastMs": 812,
-   "lastError": "",
-   "firstFailAt": null
+   "lastCheck": "2026-12-17T13:49:33.925Z",
+   "lastStatus": 0,
+   "lastMs": null,
+   "lastError": "UND_ERR_CONNECT_TIMEOUT",
+   "firstFailAt": "2026-12-17T13:49:33.925Z"
   },
   "foundry": {
    "status": "up",
    "since": "2026-11-13T14:30:28.716Z",
-   "fails": 0,
+   "fails": 1,
    "incidents": [],
    "name": "Foundry",
    "url": "https://sienna-camel-377697.hostingersite.com/",
-   "lastCheck": "2026-12-17T12:51:57.156Z",
-   "lastStatus": 200,
-   "lastMs": 164,
-   "lastError": "",
-   "firstFailAt": null
+   "lastCheck": "2026-12-17T13:49:33.925Z",
+   "lastStatus": 0,
+   "lastMs": null,
+   "lastError": "ETIMEDOUT",
+   "firstFailAt": "2026-12-17T13:49:33.925Z"
   },
   "puure-digital": {
    "status": "up",
    "since": "2026-11-13T14:30:28.716Z",
-   "fails": 0,
+   "fails": 1,
    "incidents": [],
    "name": "Puure Digital",
    "url": "https://puuredigital.co.uk/",
-   "lastCheck": "2026-12-17T12:51:57.156Z",
-   "lastStatus": 200,
-   "lastMs": 563,
-   "lastError": "",
-   "firstFailAt": null
+   "lastCheck": "2026-12-17T13:49:33.925Z",
+   "lastStatus": 0,
+   "lastMs": null,
+   "lastError": "UND_ERR_CONNECT_TIMEOUT",
+   "firstFailAt": "2026-12-17T13:49:33.925Z"
   }
  },
- "updatedAt": "2026-12-17T12:51:57.156Z"
+ "updatedAt": "2026-12-17T13:49:33.925Z"
 }
