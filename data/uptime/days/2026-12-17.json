@@ -2,7 +2,7 @@
  "date": "2026-12-17",
  "sites": {
   "payroll-protect": {
-   "checks": 7,
+   "checks": 8,
    "up": 6,
    "ms": [
     612,
@@ -17,11 +17,16 @@
      "at": "2026-12-17T13:49:33.925Z",
      "status": 0,
      "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+     "at": "2026-12-17T18:45:35.728Z",
+     "status": 0,
+     "error": "UND_ERR_CONNECT_TIMEOUT"
     }
    ]
   },
   "foundry": {
-   "checks": 7,
+   "checks": 8,
    "up": 6,
    "ms": [
     274,
@@ -36,11 +41,16 @@
      "at": "2026-12-17T13:49:33.925Z",
      "status": 0,
      "error": "ETIMEDOUT"
+    },
+    {
+     "at": "2026-12-17T18:45:35.728Z",
+     "status": 0,
+     "error": "ETIMEDOUT"
     }
    ]
   },
   "puure-digital": {
-   "checks": 7,
+   "checks": 8,
    "up": 6,
    "ms": [
     499,
@@ -53,6 +63,11 @@
    "fails": [
     {
      "at": "2026-12-17T13:49:33.925Z",
+     "status": 0,
+     "error": "UND_ERR_CONNECT_TIMEOUT"
+    },
+    {
+     "at": "2026-12-17T18:45:35.728Z",
      "status": 0,
      "error": "UND_ERR_CONNECT_TIMEOUT"
     }
