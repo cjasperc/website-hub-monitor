@@ -1,67 +1,46 @@
 {
  "sites": {
   "payroll-protect": {
-   "status": "down",
-   "since": "2026-12-17T13:49:33.925Z",
-   "fails": 2,
-   "incidents": [
-    {
-     "start": "2026-12-17T13:49:33.925Z",
-     "end": null,
-     "minutes": null,
-     "reason": "UND_ERR_CONNECT_TIMEOUT"
-    }
-   ],
+   "status": "up",
+   "since": "2026-11-13T14:30:28.716Z",
+   "fails": 0,
+   "incidents": [],
    "name": "PayRoll Protect",
    "url": "https://payrollprotect.co.uk/",
    "lastCheck": "2026-12-17T18:45:35.728Z",
    "lastStatus": 0,
    "lastMs": null,
    "lastError": "UND_ERR_CONNECT_TIMEOUT",
-   "firstFailAt": "2026-12-17T13:49:33.925Z",
-   "issue": 1
+   "firstFailAt": null,
+   "issue": null
   },
   "foundry": {
-   "status": "down",
-   "since": "2026-12-17T13:49:33.925Z",
-   "fails": 2,
-   "incidents": [
-    {
-     "start": "2026-12-17T13:49:33.925Z",
-     "end": null,
-     "minutes": null,
-     "reason": "ETIMEDOUT"
-    }
-   ],
+   "status": "up",
+   "since": "2026-11-13T14:30:28.716Z",
+   "fails": 0,
+   "incidents": [],
    "name": "Foundry",
    "url": "https://sienna-camel-377697.hostingersite.com/",
    "lastCheck": "2026-12-17T18:45:35.728Z",
    "lastStatus": 0,
    "lastMs": null,
    "lastError": "ETIMEDOUT",
-   "firstFailAt": "2026-12-17T13:49:33.925Z",
-   "issue": 2
+   "firstFailAt": null,
+   "issue": null
   },
   "puure-digital": {
-   "status": "down",
-   "since": "2026-12-17T13:49:33.925Z",
-   "fails": 2,
-   "incidents": [
-    {
-     "start": "2026-12-17T13:49:33.925Z",
-     "end": null,
-     "minutes": null,
-     "reason": "UND_ERR_CONNECT_TIMEOUT"
-    }
-   ],
+   "status": "up",
+   "since": "2026-11-13T14:30:28.716Z",
+   "fails": 0,
+   "incidents": [],
    "name": "Puure Digital",
    "url": "https://puuredigital.co.uk/",
    "lastCheck": "2026-12-17T18:45:35.728Z",
    "lastStatus": 0,
    "lastMs": null,
    "lastError": "UND_ERR_CONNECT_TIMEOUT",
-   "firstFailAt": "2026-12-17T13:49:33.925Z",
-   "issue": 3
+   "firstFailAt": null,
+   "issue": null
   }
  },
  "updatedAt": "2026-12-17T18:45:35.728Z"

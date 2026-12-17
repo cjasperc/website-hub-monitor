@@ -1,10 +1,20 @@
 // Runs every 5 minutes. Fetches each site's main page, adds the result to today's tally,
 // and keeps each site's current state. When a site fails twice in a row it opens a GitHub
 // issue (GitHub emails and pushes it like any other), and closes it when the site answers again.
+//
+// A failed fetch is retried twice, 15 s apart, before it counts: GitHub's runners sometimes can't
+// connect to Hostinger for a moment, and every site then times out at once while staying up.
+// "In a row" means within FAIL_WINDOW_MIN: GitHub often runs this schedule only every few hours,
+// and two blips hours apart are not an outage. When every site fails, a control URL is tried;
+// if that fails too, the runner has no network and the check isn't counted at all.
 import { UA, readJson, writeJson, loadConfig, today, gh } from './lib.mjs';
 
 const TIMEOUT_MS = 20000;
 const FAILS_BEFORE_DOWN = 2;
+const RETRIES = 2;
+const RETRY_WAIT_MS = 15000;
+const FAIL_WINDOW_MIN = 30;
+const CONTROL_URL = 'https://www.google.com/generate_204';
 const now = new Date();
 const iso = now.toISOString();
 const { sites, notify = [] } = loadConfig();
@@ -33,8 +43,27 @@ async function probe(url) {
   }
 }
 
-const results = await Promise.all(sites.map(async (site) => [site, await probe(site.url)]));
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function probeWithRetry(url) {
+  let r = await probe(url);
+  for (let i = 0; i < RETRIES && r.error; i++) {
+    await sleep(RETRY_WAIT_MS);
+    r = await probe(url);
+  }
+  return r;
+}
+
+const results = await Promise.all(sites.map(async (site) => [site, await probeWithRetry(site.url)]));
 let labelReady = false;
+
+if (results.length && results.every(([, r]) => r.error)) {
+  const control = await probe(CONTROL_URL);
+  if (control.error) {
+    console.log(`Every site and the control URL failed (${control.error}): the runner has no network, so this check is not counted.`);
+    process.exit(0);
+  }
+}
 
 for (const [site, r] of results) {
   const ok = !r.error;
@@ -76,7 +105,13 @@ for (const [site, r] of results) {
     s.fails = 0;
     s.firstFailAt = null;
   } else {
+    // An earlier failure only counts towards this one if it was recent.
+    if (s.fails > 0 && s.status === 'up' && (s.lastFailAt || s.firstFailAt) && now - new Date(s.lastFailAt || s.firstFailAt) > FAIL_WINDOW_MIN * 60000) {
+      s.fails = 0;
+      s.firstFailAt = null;
+    }
     s.fails += 1;
+    s.lastFailAt = iso;
     if (s.fails === 1) s.firstFailAt = iso;
     if (s.status === 'up' && s.fails >= FAILS_BEFORE_DOWN) {
       s.status = 'down';
