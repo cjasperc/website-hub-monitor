@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-18",
+ "sites": {
+  "payroll-protect": {
+   "checks": 1,
+   "up": 0,
+   "ms": [],
+   "fails": [
+    {
+     "at": "2026-12-18T01:46:11.793Z",
+     "status": 0,
+     "error": "UND_ERR_CONNECT_TIMEOUT"
+    }
+   ]
+  },
+  "foundry": {
+   "checks": 1,
+   "up": 0,
+   "ms": [],
+   "fails": [
+    {
+     "at": "2026-12-18T01:46:11.793Z",
+     "status": 0,
+     "error": "ETIMEDOUT"
+    }
+   ]
+  },
+  "puure-digital": {
+   "checks": 1,
+   "up": 0,
+   "ms": [],
+   "fails": [
+    {
+     "at": "2026-12-18T01:46:11.793Z",
+     "status": 0,
+     "error": "UND_ERR_CONNECT_TIMEOUT"
+    }
+   ]
+  }
+ }
+}
