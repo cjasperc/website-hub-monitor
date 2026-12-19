@@ -11,6 +11,7 @@
     { "id": "comsure", "name": "ComSure", "url": "https://comsure.uk/", "page": "Home", "pages": [], "active": true },
     { "id": "scalperfection", "name": "ScalPerfection", "url": "https://scalperfection.co.uk/", "page": "Home", "pages": [], "active": true },
     { "id": "simply-smp", "name": "Simply SMP", "url": "https://www.simplysmp.co.uk/", "page": "Home", "pages": [], "active": true },
-    { "id": "watmores", "name": "Watmore's Woodburners", "url": "https://watmoreswoodburners.com/", "page": "Home", "pages": [], "active": true }
+    { "id": "watmores", "name": "Watmore's Woodburners", "url": "https://watmoreswoodburners.com/", "page": "Home", "pages": [], "active": true },
+    { "id": "foundry-live", "name": "Foundry Watch Co.", "url": "https://foundrywatch.co/", "page": "Home", "pages": [], "active": true }
   ]
 }
