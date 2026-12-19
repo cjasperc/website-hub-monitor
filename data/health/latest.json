@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "checkedAt": "2026-12-19T01:44:04.487Z",
+ "checkedAt": "2026-12-19T03:37:25.891Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
@@ -57,6 +57,126 @@
     "referrer": false
    },
    "server": "LiteSpeed",
+   "httpsRedirect": true,
+   "robots": 200,
+   "sitemap": 200,
+   "xRobots": ""
+  },
+  "beams-braces": {
+   "ssl": {
+    "validTo": "2027-03-07T09:15:46.000Z",
+    "daysLeft": 78,
+    "issuer": "Google Trust Services"
+   },
+   "status": 200,
+   "headers": {
+    "hsts": false,
+    "csp": true,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
+   },
+   "server": "cloudflare",
+   "httpsRedirect": true,
+   "robots": 200,
+   "sitemap": 200,
+   "xRobots": ""
+  },
+  "gilson-bailey": {
+   "ssl": {
+    "validTo": "2027-02-03T17:00:06.000Z",
+    "daysLeft": 46,
+    "issuer": "Let's Encrypt"
+   },
+   "status": 200,
+   "headers": {
+    "hsts": false,
+    "csp": false,
+    "nosniff": false,
+    "frame": true,
+    "referrer": false
+   },
+   "server": "LiteSpeed",
+   "httpsRedirect": false,
+   "robots": 200,
+   "sitemap": 200,
+   "xRobots": ""
+  },
+  "tardis-networks": {
+   "ssl": {
+    "validTo": "2027-02-22T12:30:05.000Z",
+    "daysLeft": 65,
+    "issuer": "Let's Encrypt"
+   },
+   "status": 200,
+   "headers": {
+    "hsts": true,
+    "csp": true,
+    "nosniff": true,
+    "frame": true,
+    "referrer": true
+   },
+   "server": "LiteSpeed",
+   "httpsRedirect": true,
+   "robots": 404,
+   "sitemap": 404,
+   "xRobots": ""
+  },
+  "comsure": {
+   "ssl": {
+    "validTo": "2027-02-10T23:39:58.000Z",
+    "daysLeft": 53,
+    "issuer": "Let's Encrypt"
+   },
+   "status": 200,
+   "headers": {
+    "hsts": false,
+    "csp": false,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
+   },
+   "server": "nginx/1.30.7",
+   "httpsRedirect": false,
+   "robots": 200,
+   "sitemap": 404,
+   "xRobots": ""
+  },
+  "scalperfection": {
+   "ssl": {
+    "validTo": "2027-02-05T16:40:03.000Z",
+    "daysLeft": 48,
+    "issuer": "Let's Encrypt"
+   },
+   "status": 200,
+   "headers": {
+    "hsts": false,
+    "csp": false,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
+   },
+   "server": "LiteSpeed",
+   "httpsRedirect": true,
+   "robots": 200,
+   "sitemap": 200,
+   "xRobots": ""
+  },
+  "simply-smp": {
+   "ssl": {
+    "validTo": "2027-01-24T17:53:33.000Z",
+    "daysLeft": 36,
+    "issuer": "Let's Encrypt"
+   },
+   "status": 200,
+   "headers": {
+    "hsts": false,
+    "csp": true,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
+   },
+   "server": "hcdn",
    "httpsRedirect": true,
    "robots": 200,
    "sitemap": 200,

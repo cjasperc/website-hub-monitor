@@ -1,0 +1,146 @@
+{
+ "checkedAt": "2026-12-19T03:38:54.240Z",
+ "lighthouse": "13.6.0",
+ "finalUrl": "https://beamsandbraces.co.uk/",
+ "speed": 96,
+ "accessibility": 97,
+ "best_practices": 100,
+ "seo": 100,
+ "fcp_s": 0.29,
+ "lcp_s": 0.89,
+ "si_s": 1.91,
+ "tbt_ms": 0,
+ "cls": 0,
+ "payload_kib": 4727,
+ "requests": 45,
+ "fix_first": "Improve image delivery",
+ "fix_saving": "77 KiB",
+ "opportunities": [
+  {
+   "id": "image-delivery-insight",
+   "title": "Improve image delivery",
+   "saving": "77 KiB"
+  },
+  {
+   "id": "unused-css-rules",
+   "title": "Reduce unused CSS",
+   "saving": "31 KiB"
+  },
+  {
+   "id": "unminified-css",
+   "title": "Minify CSS",
+   "saving": "13 KiB"
+  },
+  {
+   "id": "unminified-javascript",
+   "title": "Minify JavaScript",
+   "saving": "11 KiB"
+  },
+  {
+   "id": "cache-insight",
+   "title": "Use efficient cache lifetimes",
+   "saving": "4 KiB"
+  }
+ ],
+ "seo_issues": "",
+ "lcp_element": "<em data-shimmer=\"premium\">",
+ "heaviest": [
+  {
+   "file": "frame_*.avif",
+   "count": 26,
+   "kib": 3985
+  },
+  {
+   "file": "SourceSerif4-Italic-latin.woff2",
+   "count": 1,
+   "kib": 127
+  },
+  {
+   "file": "SourceSerif4-latin.woff2",
+   "count": 1,
+   "kib": 120
+  },
+  {
+   "file": "logo-lockup-1120.webp",
+   "count": 1,
+   "kib": 82
+  },
+  {
+   "file": "Fraunces-Italic-latin.woff2",
+   "count": 1,
+   "kib": 80
+  }
+ ],
+ "failing": {
+  "performance": [
+   {
+    "id": "cache-insight",
+    "title": "Use efficient cache lifetimes",
+    "display": "Est savings of 4 KiB"
+   },
+   {
+    "id": "forced-reflow-insight",
+    "title": "Forced reflow",
+    "display": ""
+   },
+   {
+    "id": "image-delivery-insight",
+    "title": "Improve image delivery",
+    "display": "Est savings of 77 KiB"
+   },
+   {
+    "id": "network-dependency-tree-insight",
+    "title": "Network dependency tree",
+    "display": ""
+   },
+   {
+    "id": "render-blocking-insight",
+    "title": "Render-blocking requests",
+    "display": ""
+   },
+   {
+    "id": "unminified-css",
+    "title": "Minify CSS",
+    "display": "Est savings of 13 KiB"
+   },
+   {
+    "id": "unminified-javascript",
+    "title": "Minify JavaScript",
+    "display": "Est savings of 11 KiB"
+   },
+   {
+    "id": "unused-css-rules",
+    "title": "Reduce unused CSS",
+    "display": "Est savings of 31 KiB"
+   },
+   {
+    "id": "total-byte-weight",
+    "title": "Avoid enormous network payloads",
+    "display": "Total size was 4,727 KiB"
+   }
+  ],
+  "accessibility": [
+   {
+    "id": "target-size",
+    "title": "Touch targets do not have sufficient size or spacing.",
+    "display": ""
+   }
+  ],
+  "best-practices": [],
+  "seo": []
+ },
+ "siteId": "beams-braces",
+ "site": "Beams & Braces",
+ "page": "Home",
+ "pageKey": "home",
+ "url": "https://beamsandbraces.co.uk/",
+ "device": "desktop",
+ "request": null,
+ "status": "ok",
+ "runs": [
+  96,
+  96,
+  96
+ ],
+ "note": ""
+}
