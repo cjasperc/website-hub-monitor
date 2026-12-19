@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { writeJson, loadConfig, today, currentRequest, markRequest } from './lib.mjs';
+import { writeJson, readJson, loadConfig, today, currentRequest, markRequest } from './lib.mjs';
 import { summarize } from './summarize.mjs';
 
 const RUNS = Math.max(1, Number(process.env.RUNS || 3));
@@ -85,5 +85,8 @@ for (const site of sites) {
   }
 }
 
-writeJson('data/speed/latest.json', { date, startedAt: now.toISOString(), finishedAt: new Date().toISOString(), request: runId, files: written });
+// A run for only some sites keeps the other sites' last results, so the hub doesn't lose them.
+const ran = new Set(written.map((f) => path.basename(f).split('_')[0]));
+const kept = (readJson('data/speed/latest.json', { files: [] }).files || []).filter((f) => !ran.has(path.basename(f).split('_')[0]));
+writeJson('data/speed/latest.json', { date, startedAt: now.toISOString(), finishedAt: new Date().toISOString(), request: runId, files: [...kept, ...written] });
 // The workflow's last step marks the request done or failed, after any screenshots.
