@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "checkedAt": "2026-12-19T13:03:45.409Z",
+ "checkedAt": "2026-12-19T14:31:10.706Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
@@ -197,6 +197,26 @@
     "referrer": false
    },
    "server": "hcdn",
+   "httpsRedirect": true,
+   "robots": 200,
+   "sitemap": 200,
+   "xRobots": ""
+  },
+  "foundry-live": {
+   "ssl": {
+    "validTo": "2027-02-22T17:29:08.000Z",
+    "daysLeft": 65,
+    "issuer": "Let's Encrypt"
+   },
+   "status": 200,
+   "headers": {
+    "hsts": true,
+    "csp": true,
+    "nosniff": true,
+    "frame": true,
+    "referrer": true
+   },
+   "server": "LiteSpeed",
    "httpsRedirect": true,
    "robots": 200,
    "sitemap": 200,
