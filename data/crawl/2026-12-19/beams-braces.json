@@ -1,21 +1,21 @@
 {
  "status": "ok",
- "checkedAt": "2026-12-19T03:40:19.320Z",
- "minutes": 2.6,
+ "checkedAt": "2026-12-19T13:01:42.117Z",
+ "minutes": 2.3,
  "tool": "unlighthouse",
  "device": "mobile",
  "pages": 14,
  "limit": 60,
  "average": {
-  "performance": 86,
+  "performance": 87,
   "accessibility": 100,
   "bestPractices": 100,
   "seo": 100
  },
  "slowest": [
   {
-   "path": "/",
-   "performance": 78,
+   "path": "/about",
+   "performance": 82,
    "accessibility": 100,
    "bestPractices": 100,
    "seo": 100,
@@ -23,30 +23,12 @@
    "cls": 0
   },
   {
-   "path": "/about",
-   "performance": 80,
+   "path": "/",
+   "performance": 83,
    "accessibility": 100,
    "bestPractices": 100,
    "seo": 100,
-   "lcp_s": 3.9,
-   "cls": 0
-  },
-  {
-   "path": "/buckinghamshire",
-   "performance": 82,
-   "accessibility": 100,
-   "bestPractices": 100,
-   "seo": 100,
-   "lcp_s": 4.5,
-   "cls": 0
-  },
-  {
-   "path": "/trex-signature",
-   "performance": 82,
-   "accessibility": 100,
-   "bestPractices": 100,
-   "seo": 100,
-   "lcp_s": 4.9,
+   "lcp_s": 4,
    "cls": 0
   },
   {
@@ -57,6 +39,24 @@
    "seo": 100,
    "lcp_s": 4.7,
    "cls": 0
+  },
+  {
+   "path": "/contact",
+   "performance": 86,
+   "accessibility": 100,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 4,
+   "cls": 0
+  },
+  {
+   "path": "/trex-signature",
+   "performance": 86,
+   "accessibility": 100,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 4.1,
+   "cls": 0
   }
  ],
  "seoProblems": [],
@@ -64,7 +64,16 @@
  "routes": [
   {
    "path": "/",
-   "performance": 78,
+   "performance": 83,
+   "accessibility": 100,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 4,
+   "cls": 0
+  },
+  {
+   "path": "/about",
+   "performance": 82,
    "accessibility": 100,
    "bestPractices": 100,
    "seo": 100,
@@ -72,53 +81,44 @@
    "cls": 0
   },
   {
-   "path": "/about",
-   "performance": 80,
-   "accessibility": 100,
-   "bestPractices": 100,
-   "seo": 100,
-   "lcp_s": 3.9,
-   "cls": 0
-  },
-  {
    "path": "/blog",
-   "performance": 88,
+   "performance": 87,
    "accessibility": 100,
    "bestPractices": 100,
    "seo": 100,
-   "lcp_s": 3.9,
+   "lcp_s": 4.1,
    "cls": 0
   },
   {
    "path": "/buckinghamshire",
-   "performance": 82,
-   "accessibility": 100,
-   "bestPractices": 100,
-   "seo": 100,
-   "lcp_s": 4.5,
-   "cls": 0
-  },
-  {
-   "path": "/contact",
    "performance": 90,
    "accessibility": 100,
    "bestPractices": 100,
    "seo": 100,
-   "lcp_s": 3.6,
+   "lcp_s": 3.5,
+   "cls": 0
+  },
+  {
+   "path": "/contact",
+   "performance": 86,
+   "accessibility": 100,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 4,
    "cls": 0
   },
   {
    "path": "/ipe-look-trex-deck-hardwick-norwich",
-   "performance": 88,
+   "performance": 87,
    "accessibility": 100,
    "bestPractices": 100,
    "seo": 100,
-   "lcp_s": 3.9,
+   "lcp_s": 4.1,
    "cls": 0
   },
   {
    "path": "/railing-lighting",
-   "performance": 92,
+   "performance": 93,
    "accessibility": 100,
    "bestPractices": 100,
    "seo": 100,
@@ -127,7 +127,7 @@
   },
   {
    "path": "/see-us-in-action",
-   "performance": 86,
+   "performance": 87,
    "accessibility": 100,
    "bestPractices": 100,
    "seo": 100,
@@ -136,29 +136,29 @@
   },
   {
    "path": "/trex",
-   "performance": 92,
+   "performance": 93,
    "accessibility": 100,
    "bestPractices": 100,
    "seo": 100,
-   "lcp_s": 3.4,
+   "lcp_s": 3.2,
    "cls": 0
   },
   {
    "path": "/trex-enhance-naturals",
-   "performance": 89,
+   "performance": 88,
    "accessibility": 100,
    "bestPractices": 100,
    "seo": 100,
-   "lcp_s": 3.8,
+   "lcp_s": 4,
    "cls": 0
   },
   {
    "path": "/trex-signature",
-   "performance": 82,
+   "performance": 86,
    "accessibility": 100,
    "bestPractices": 100,
    "seo": 100,
-   "lcp_s": 4.9,
+   "lcp_s": 4.1,
    "cls": 0
   },
   {

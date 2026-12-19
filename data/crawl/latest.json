@@ -245,8 +245,200 @@
    "seoProblems": [],
    "broken": [],
    "file": "data/crawl/2026-12-19/puure-digital.json"
+  },
+  "beams-braces": {
+   "status": "ok",
+   "checkedAt": "2026-12-19T13:01:42.117Z",
+   "minutes": 2.3,
+   "tool": "unlighthouse",
+   "device": "mobile",
+   "pages": 14,
+   "limit": 60,
+   "average": {
+    "performance": 87,
+    "accessibility": 100,
+    "bestPractices": 100,
+    "seo": 100
+   },
+   "slowest": [
+    {
+     "path": "/about",
+     "performance": 82,
+     "accessibility": 100,
+     "bestPractices": 100,
+     "seo": 100,
+     "lcp_s": 4.1,
+     "cls": 0
+    },
+    {
+     "path": "/",
+     "performance": 83,
+     "accessibility": 100,
+     "bestPractices": 100,
+     "seo": 100,
+     "lcp_s": 4,
+     "cls": 0
+    },
+    {
+     "path": "/trex-transcend",
+     "performance": 83,
+     "accessibility": 100,
+     "bestPractices": 100,
+     "seo": 100,
+     "lcp_s": 4.7,
+     "cls": 0
+    },
+    {
+     "path": "/contact",
+     "performance": 86,
+     "accessibility": 100,
+     "bestPractices": 100,
+     "seo": 100,
+     "lcp_s": 4,
+     "cls": 0
+    },
+    {
+     "path": "/trex-signature",
+     "performance": 86,
+     "accessibility": 100,
+     "bestPractices": 100,
+     "seo": 100,
+     "lcp_s": 4.1,
+     "cls": 0
+    }
+   ],
+   "seoProblems": [],
+   "broken": [],
+   "file": "data/crawl/2026-12-19/beams-braces.json"
+  },
+  "gilson-bailey": {
+   "status": "ok",
+   "checkedAt": "2026-12-19T13:02:21.626Z",
+   "minutes": 0.7,
+   "tool": "unlighthouse",
+   "device": "mobile",
+   "pages": 1,
+   "limit": 60,
+   "average": {
+    "performance": 65,
+    "accessibility": 91,
+    "bestPractices": 73,
+    "seo": 82
+   },
+   "slowest": [
+    {
+     "path": "/",
+     "performance": 65,
+     "accessibility": 91,
+     "bestPractices": 73,
+     "seo": 82,
+     "lcp_s": 4.6,
+     "cls": 0.006
+    }
+   ],
+   "seoProblems": [
+    {
+     "id": "meta-description",
+     "title": "Document does not have a meta description",
+     "pages": [
+      "/"
+     ]
+    }
+   ],
+   "broken": [],
+   "file": "data/crawl/2026-12-19/gilson-bailey.json"
+  },
+  "tardis-networks": {
+   "status": "ok",
+   "checkedAt": "2026-12-19T13:02:39.552Z",
+   "minutes": 0.3,
+   "tool": "unlighthouse",
+   "device": "mobile",
+   "pages": 1,
+   "limit": 60,
+   "average": {
+    "performance": 99,
+    "accessibility": 100,
+    "bestPractices": 96,
+    "seo": 100
+   },
+   "slowest": [
+    {
+     "path": "/",
+     "performance": 99,
+     "accessibility": 100,
+     "bestPractices": 96,
+     "seo": 100,
+     "lcp_s": 1.2,
+     "cls": 0.002
+    }
+   ],
+   "seoProblems": [],
+   "broken": [],
+   "file": "data/crawl/2026-12-19/tardis-networks.json"
+  },
+  "comsure": {
+   "status": "ok",
+   "checkedAt": "2026-12-19T13:02:42.698Z",
+   "minutes": 0.1,
+   "tool": "unlighthouse",
+   "device": "mobile",
+   "pages": 0,
+   "limit": 60,
+   "average": {
+    "performance": null,
+    "accessibility": null,
+    "bestPractices": null,
+    "seo": null
+   },
+   "slowest": [],
+   "seoProblems": [],
+   "broken": [
+    {
+     "path": "/",
+     "status": 403
+    }
+   ],
+   "file": "data/crawl/2026-12-19/comsure.json"
+  },
+  "scalperfection": {
+   "status": "ok",
+   "checkedAt": "2026-12-19T13:02:58.841Z",
+   "minutes": 0.3,
+   "tool": "unlighthouse",
+   "device": "mobile",
+   "pages": 1,
+   "limit": 60,
+   "average": {
+    "performance": 100,
+    "accessibility": 94,
+    "bestPractices": 96,
+    "seo": 82
+   },
+   "slowest": [
+    {
+     "path": "/",
+     "performance": 100,
+     "accessibility": 94,
+     "bestPractices": 96,
+     "seo": 82,
+     "lcp_s": 0.8,
+     "cls": 0
+    }
+   ],
+   "seoProblems": [
+    {
+     "id": "meta-description",
+     "title": "Document does not have a meta description",
+     "pages": [
+      "/"
+     ]
+    }
+   ],
+   "broken": [],
+   "file": "data/crawl/2026-12-19/scalperfection.json"
   }
  },
  "date": "2026-12-19",
- "checkedAt": "2026-12-19T03:08:31.070Z"
+ "checkedAt": "2026-12-19T13:02:58.841Z"
 }

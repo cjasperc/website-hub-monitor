@@ -1,13 +1,13 @@
 {
  "status": "ok",
- "checkedAt": "2026-12-19T03:41:01.623Z",
+ "checkedAt": "2026-12-19T13:02:21.626Z",
  "minutes": 0.7,
  "tool": "unlighthouse",
  "device": "mobile",
  "pages": 1,
  "limit": 60,
  "average": {
-  "performance": 62,
+  "performance": 65,
   "accessibility": 91,
   "bestPractices": 73,
   "seo": 82
@@ -15,11 +15,11 @@
  "slowest": [
   {
    "path": "/",
-   "performance": 62,
+   "performance": 65,
    "accessibility": 91,
    "bestPractices": 73,
    "seo": 82,
-   "lcp_s": 5.1,
+   "lcp_s": 4.6,
    "cls": 0.006
   }
  ],
@@ -36,11 +36,11 @@
  "routes": [
   {
    "path": "/",
-   "performance": 62,
+   "performance": 65,
    "accessibility": 91,
    "bestPractices": 73,
    "seo": 82,
-   "lcp_s": 5.1,
+   "lcp_s": 4.6,
    "cls": 0.006
   }
  ]
