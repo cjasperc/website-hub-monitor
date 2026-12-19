@@ -94,7 +94,7 @@ function crawlSite(site) {
       const a = lhr.audits[id];
       if (!a || a.scoreDisplayMode === 'notApplicable' || a.scoreDisplayMode === 'manual' || a.score === null || a.score >= 1) continue;
       const p = problems.get(id) || { id, title: String(a.title || id).slice(0, 160), pages: [] };
-      if (p.pages.length < 200) p.pages.push(page.slice(0, 300));
+      if (p.pages.length < 200 && !p.pages.includes(page.slice(0, 300))) p.pages.push(page.slice(0, 300));
       problems.set(id, p);
     }
   }
