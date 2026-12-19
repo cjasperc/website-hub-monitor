@@ -1,0 +1,24 @@
+{
+ "status": "ok",
+ "checkedAt": "2026-12-19T03:41:21.090Z",
+ "minutes": 0,
+ "tool": "unlighthouse",
+ "device": "mobile",
+ "pages": 0,
+ "limit": 60,
+ "average": {
+  "performance": null,
+  "accessibility": null,
+  "bestPractices": null,
+  "seo": null
+ },
+ "slowest": [],
+ "seoProblems": [],
+ "broken": [
+  {
+   "path": "/",
+   "status": 403
+  }
+ ],
+ "routes": []
+}
