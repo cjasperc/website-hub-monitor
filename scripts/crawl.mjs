@@ -9,7 +9,7 @@ import { spawnSync } from 'node:child_process';
 import { loadConfig, readJson, today, writeJson } from './lib.mjs';
 
 const MAX_PAGES = Number(process.env.CRAWL_MAX_PAGES || 60);
-const PER_SITE_MINUTES = Number(process.env.CRAWL_MINUTES || 20);
+const PER_SITE_MINUTES = Number(process.env.CRAWL_MINUTES || 15);
 // Lighthouse SEO checks worth fixing when they fail on a page.
 const SEO_AUDITS = ['is-crawlable', 'document-title', 'meta-description', 'http-status-code', 'link-text', 'crawlable-anchors', 'image-alt', 'hreflang', 'canonical'];
 
@@ -133,7 +133,8 @@ for (const site of sites) {
   const { routes, ...short } = summary;
   latest.sites[site.id] = { ...short, file: `data/crawl/${day}/${site.id}.json` };
   console.log(`  ${summary.status}: ${summary.pages ?? 0} pages, ${summary.seoProblems?.length ?? 0} SEO problems, ${summary.broken?.length ?? 0} broken links`);
+  // Saved after every site, so a run that stops early still keeps what it finished.
+  latest.date = day;
+  latest.checkedAt = new Date().toISOString();
+  writeJson('data/crawl/latest.json', latest);
 }
-latest.date = day;
-latest.checkedAt = new Date().toISOString();
-writeJson('data/crawl/latest.json', latest);
