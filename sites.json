@@ -2,8 +2,14 @@
   "notify": ["cjasperc"],
   "devices": ["mobile", "desktop"],
   "sites": [
-    { "id": "payroll-protect", "name": "PayRoll Protect", "url": "https://payrollprotect.co.uk/", "page": "Home", "pages": [], "active": true },
-    { "id": "foundry", "name": "Foundry", "url": "https://sienna-camel-377697.hostingersite.com/", "page": "Home (staging)", "pages": [], "active": true },
-    { "id": "puure-digital", "name": "Puure Digital", "url": "https://puuredigital.co.uk/", "page": "Home", "pages": [], "active": true }
+    {"id":  "payroll-protect", "name":  "PayRoll Protect", "url":  "https://payrollprotect.co.uk/", "page":  "Home", "pages":  [], "active":  true},
+    {"id":  "foundry", "name":  "Foundry", "url":  "https://sienna-camel-377697.hostingersite.com/", "page":  "Home (staging)", "pages":  [], "active":  true},
+    {"id":  "puure-digital", "name":  "Puure Digital", "url":  "https://puuredigital.co.uk/", "page":  "Home", "pages":  [], "active":  true},
+    {"id":  "beams-braces", "name":  "Beams & Braces", "url":  "https://beamsandbraces.co.uk/", "page":  "Home", "pages":  [], "active":  true},
+    {"id":  "gilson-bailey", "name":  "Gilson Bailey", "url":  "https://www.gilsonbailey.co.uk/", "page":  "Home", "pages":  [], "active":  true},
+    {"id":  "tardis-networks", "name":  "Tardis Networks", "url":  "https://tardisnetworks.uk/", "page":  "Home", "pages":  [], "active":  true},
+    {"id":  "comsure", "name":  "ComSure", "url":  "https://comsure.uk/", "page":  "Home", "pages":  [], "active":  true},
+    {"id":  "scalperfection", "name":  "ScalPerfection", "url":  "https://scalperfection.co.uk/", "page":  "Home", "pages":  [], "active":  true},
+    {"id":  "simply-smp", "name":  "Simply SMP", "url":  "https://www.simplysmp.co.uk/", "page":  "Home", "pages":  [], "active":  true}
   ]
 }
