@@ -1,0 +1,252 @@
+{
+ "sites": {
+  "payroll-protect": {
+   "status": "ok",
+   "checkedAt": "2026-12-19T03:05:38.318Z",
+   "minutes": 1.6,
+   "tool": "unlighthouse",
+   "device": "mobile",
+   "pages": 8,
+   "limit": 60,
+   "average": {
+    "performance": 91,
+    "accessibility": 99,
+    "bestPractices": 100,
+    "seo": 91
+   },
+   "slowest": [
+    {
+     "path": "/book",
+     "performance": 68,
+     "accessibility": 97,
+     "bestPractices": 100,
+     "seo": 100,
+     "lcp_s": 8.6,
+     "cls": 0
+    },
+    {
+     "path": "/",
+     "performance": 84,
+     "accessibility": 97,
+     "bestPractices": 100,
+     "seo": 100,
+     "lcp_s": 3.9,
+     "cls": 0
+    },
+    {
+     "path": "/calculator",
+     "performance": 90,
+     "accessibility": 100,
+     "bestPractices": 100,
+     "seo": 100,
+     "lcp_s": 3.4,
+     "cls": 0
+    },
+    {
+     "path": "/installation",
+     "performance": 93,
+     "accessibility": 100,
+     "bestPractices": 100,
+     "seo": 100,
+     "lcp_s": 3.1,
+     "cls": 0
+    },
+    {
+     "path": "/calculator?spend=180000",
+     "performance": 95,
+     "accessibility": 100,
+     "bestPractices": 100,
+     "seo": 100,
+     "lcp_s": 2.9,
+     "cls": 0
+    }
+   ],
+   "seoProblems": [
+    {
+     "id": "is-crawlable",
+     "title": "Page is blocked from indexing",
+     "pages": [
+      "/privacy",
+      "/proposal/"
+     ]
+    },
+    {
+     "id": "meta-description",
+     "title": "Document does not have a meta description",
+     "pages": [
+      "/proposal/"
+     ]
+    }
+   ],
+   "broken": [],
+   "file": "data/crawl/2026-12-19/payroll-protect.json"
+  },
+  "foundry": {
+   "status": "ok",
+   "checkedAt": "2026-12-19T03:07:40.373Z",
+   "minutes": 2,
+   "tool": "unlighthouse",
+   "device": "mobile",
+   "pages": 21,
+   "limit": 60,
+   "average": {
+    "performance": 93,
+    "accessibility": 96,
+    "bestPractices": 100,
+    "seo": 69
+   },
+   "slowest": [
+    {
+     "path": "/",
+     "performance": 71,
+     "accessibility": 97,
+     "bestPractices": 100,
+     "seo": 69,
+     "lcp_s": 22.7,
+     "cls": 0.014
+    },
+    {
+     "path": "/wear-the-work/",
+     "performance": 77,
+     "accessibility": 96,
+     "bestPractices": 100,
+     "seo": 69,
+     "lcp_s": 3.9,
+     "cls": 0.208
+    },
+    {
+     "path": "/engraving/",
+     "performance": 82,
+     "accessibility": 96,
+     "bestPractices": 96,
+     "seo": 69,
+     "lcp_s": 3.8,
+     "cls": 0.035
+    },
+    {
+     "path": "/foreman-45/",
+     "performance": 82,
+     "accessibility": 97,
+     "bestPractices": 100,
+     "seo": 69,
+     "lcp_s": 4.7,
+     "cls": 0
+    },
+    {
+     "path": "/privacy/",
+     "performance": 89,
+     "accessibility": 96,
+     "bestPractices": 100,
+     "seo": 61,
+     "lcp_s": 1.6,
+     "cls": 0.217
+    }
+   ],
+   "seoProblems": [
+    {
+     "id": "is-crawlable",
+     "title": "Page is blocked from indexing",
+     "pages": [
+      "/chronograph/",
+      "/companies/",
+      "/contact/",
+      "/contact/",
+      "/contact/",
+      "/contact/",
+      "/contact/",
+      "/engraving/",
+      "/foreman-45/",
+      "/",
+      "/privacy/",
+      "/retailers/",
+      "/returns/",
+      "/shipping/",
+      "/shop/",
+      "/size-guide/",
+      "/story/",
+      "/support/",
+      "/terms/",
+      "/warranty/",
+      "/wear-the-work/"
+     ]
+    },
+    {
+     "id": "link-text",
+     "title": "Links do not have descriptive text",
+     "pages": [
+      "/privacy/"
+     ]
+    }
+   ],
+   "broken": [],
+   "file": "data/crawl/2026-12-19/foundry.json"
+  },
+  "puure-digital": {
+   "status": "ok",
+   "checkedAt": "2026-12-19T03:08:31.070Z",
+   "minutes": 0.8,
+   "tool": "unlighthouse",
+   "device": "mobile",
+   "pages": 7,
+   "limit": 60,
+   "average": {
+    "performance": 89,
+    "accessibility": 92,
+    "bestPractices": 99,
+    "seo": 100
+   },
+   "slowest": [
+    {
+     "path": "/website-build",
+     "performance": 74,
+     "accessibility": 93,
+     "bestPractices": 100,
+     "seo": 100,
+     "lcp_s": 9.8,
+     "cls": 0
+    },
+    {
+     "path": "/book",
+     "performance": 80,
+     "accessibility": 90,
+     "bestPractices": 96,
+     "seo": 100,
+     "lcp_s": 4.9,
+     "cls": 0
+    },
+    {
+     "path": "/",
+     "performance": 86,
+     "accessibility": 89,
+     "bestPractices": 100,
+     "seo": 100,
+     "lcp_s": 2.7,
+     "cls": 0
+    },
+    {
+     "path": "/about",
+     "performance": 92,
+     "accessibility": 92,
+     "bestPractices": 100,
+     "seo": 100,
+     "lcp_s": 3.1,
+     "cls": 0
+    },
+    {
+     "path": "/lead-engine",
+     "performance": 95,
+     "accessibility": 93,
+     "bestPractices": 100,
+     "seo": 100,
+     "lcp_s": 2.7,
+     "cls": 0
+    }
+   ],
+   "seoProblems": [],
+   "broken": [],
+   "file": "data/crawl/2026-12-19/puure-digital.json"
+  }
+ },
+ "date": "2026-12-19",
+ "checkedAt": "2026-12-19T03:08:31.070Z"
+}
