@@ -1,20 +1,10 @@
 {
  "date": "2026-12-19",
- "startedAt": "2026-12-19T03:37:45.421Z",
- "finishedAt": "2026-12-19T03:43:59.473Z",
+ "startedAt": "2026-12-19T13:04:05.688Z",
+ "finishedAt": "2026-12-19T13:04:50.113Z",
  "request": null,
  "files": [
-  "data/speed/2026-12-19/beams-braces_home_mobile.json",
-  "data/speed/2026-12-19/beams-braces_home_desktop.json",
-  "data/speed/2026-12-19/gilson-bailey_home_mobile.json",
-  "data/speed/2026-12-19/gilson-bailey_home_desktop.json",
-  "data/speed/2026-12-19/tardis-networks_home_mobile.json",
-  "data/speed/2026-12-19/tardis-networks_home_desktop.json",
-  "data/speed/2026-12-19/comsure_home_mobile.json",
-  "data/speed/2026-12-19/comsure_home_desktop.json",
-  "data/speed/2026-12-19/scalperfection_home_mobile.json",
-  "data/speed/2026-12-19/scalperfection_home_desktop.json",
-  "data/speed/2026-12-19/simply-smp_home_mobile.json",
-  "data/speed/2026-12-19/simply-smp_home_desktop.json"
+  "data/speed/2026-12-19/watmores_home_mobile.json",
+  "data/speed/2026-12-19/watmores_home_desktop.json"
  ]
 }
