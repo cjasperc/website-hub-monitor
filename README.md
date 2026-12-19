@@ -45,6 +45,7 @@ issue rules are the same every time. It runs every day at 06:41 UTC and after ea
 | `shots.mjs` | Screenshots and page facts, for reviews only |
 | `ask.mjs`, `wait.mjs`, `finish.mjs` | Requests from the hub and their status |
 | `hub-import.mjs` | The writes that bring all of it into the hub |
+| `crawl.mjs` | Weekly whole-site check with Unlighthouse: every page (up to 60 a site) through Lighthouse on a phone profile, SEO problems by page and broken links, in `data/crawl/`. The PuureDigital Hub reads `data/crawl/latest.json`. |
 
 ## Stopping it
 
