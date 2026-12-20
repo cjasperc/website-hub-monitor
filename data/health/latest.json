@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "checkedAt": "2026-12-20T02:19:41.838Z",
+ "checkedAt": "2026-12-20T10:44:11.959Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
@@ -65,7 +65,7 @@
   "beams-braces": {
    "ssl": {
     "validTo": "2027-03-07T09:15:46.000Z",
-    "daysLeft": 77,
+    "daysLeft": 76,
     "issuer": "Google Trust Services"
    },
    "status": 200,

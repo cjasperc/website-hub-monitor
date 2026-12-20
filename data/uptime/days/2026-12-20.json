@@ -2,11 +2,12 @@
  "date": "2026-12-20",
  "sites": {
   "payroll-protect": {
-   "checks": 3,
-   "up": 2,
+   "checks": 4,
+   "up": 3,
    "ms": [
     487,
-    674
+    674,
+    478
    ],
    "fails": [
     {
@@ -17,11 +18,12 @@
    ]
   },
   "foundry": {
-   "checks": 3,
-   "up": 2,
+   "checks": 4,
+   "up": 3,
    "ms": [
     205,
-    265
+    265,
+    169
    ],
    "fails": [
     {
@@ -32,11 +34,12 @@
    ]
   },
   "puure-digital": {
-   "checks": 3,
-   "up": 2,
+   "checks": 4,
+   "up": 3,
    "ms": [
     449,
-    623
+    623,
+    398
    ],
    "fails": [
     {
@@ -47,11 +50,12 @@
    ]
   },
   "beams-braces": {
-   "checks": 3,
-   "up": 2,
+   "checks": 4,
+   "up": 3,
    "ms": [
     651,
-    1042
+    1042,
+    209
    ],
    "fails": [
     {
@@ -62,21 +66,23 @@
    ]
   },
   "gilson-bailey": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     2221,
     633,
-    981
+    981,
+    566
    ],
    "fails": []
   },
   "tardis-networks": {
-   "checks": 3,
-   "up": 2,
+   "checks": 4,
+   "up": 3,
    "ms": [
     607,
-    813
+    813,
+    536
    ],
    "fails": [
     {
@@ -87,11 +93,12 @@
    ]
   },
   "comsure": {
-   "checks": 3,
-   "up": 2,
+   "checks": 4,
+   "up": 3,
    "ms": [
     979,
-    997
+    997,
+    441
    ],
    "fails": [
     {
@@ -102,21 +109,23 @@
    ]
   },
   "scalperfection": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     1242,
     599,
-    928
+    928,
+    491
    ],
    "fails": []
   },
   "simply-smp": {
-   "checks": 3,
-   "up": 2,
+   "checks": 4,
+   "up": 3,
    "ms": [
     515,
-    984
+    984,
+    340
    ],
    "fails": [
     {
@@ -127,11 +136,12 @@
    ]
   },
   "watmores": {
-   "checks": 3,
-   "up": 2,
+   "checks": 4,
+   "up": 3,
    "ms": [
     575,
-    896
+    896,
+    331
    ],
    "fails": [
     {
@@ -142,11 +152,12 @@
    ]
   },
   "foundry-live": {
-   "checks": 3,
-   "up": 2,
+   "checks": 4,
+   "up": 3,
    "ms": [
     749,
-    1259
+    1259,
+    560
    ],
    "fails": [
     {
