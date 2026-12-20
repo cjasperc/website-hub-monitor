@@ -2,12 +2,13 @@
  "date": "2026-12-20",
  "sites": {
   "payroll-protect": {
-   "checks": 4,
-   "up": 3,
+   "checks": 5,
+   "up": 4,
    "ms": [
     487,
     674,
-    478
+    478,
+    736
    ],
    "fails": [
     {
@@ -18,12 +19,13 @@
    ]
   },
   "foundry": {
-   "checks": 4,
-   "up": 3,
+   "checks": 5,
+   "up": 4,
    "ms": [
     205,
     265,
-    169
+    169,
+    380
    ],
    "fails": [
     {
@@ -34,12 +36,13 @@
    ]
   },
   "puure-digital": {
-   "checks": 4,
-   "up": 3,
+   "checks": 5,
+   "up": 4,
    "ms": [
     449,
     623,
-    398
+    398,
+    712
    ],
    "fails": [
     {
@@ -50,12 +53,13 @@
    ]
   },
   "beams-braces": {
-   "checks": 4,
-   "up": 3,
+   "checks": 5,
+   "up": 4,
    "ms": [
     651,
     1042,
-    209
+    209,
+    1330
    ],
    "fails": [
     {
@@ -66,23 +70,25 @@
    ]
   },
   "gilson-bailey": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "ms": [
     2221,
     633,
     981,
-    566
+    566,
+    714
    ],
    "fails": []
   },
   "tardis-networks": {
-   "checks": 4,
-   "up": 3,
+   "checks": 5,
+   "up": 4,
    "ms": [
     607,
     813,
-    536
+    536,
+    702
    ],
    "fails": [
     {
@@ -93,12 +99,13 @@
    ]
   },
   "comsure": {
-   "checks": 4,
-   "up": 3,
+   "checks": 5,
+   "up": 4,
    "ms": [
     979,
     997,
-    441
+    441,
+    679
    ],
    "fails": [
     {
@@ -109,23 +116,25 @@
    ]
   },
   "scalperfection": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "ms": [
     1242,
     599,
     928,
-    491
+    491,
+    636
    ],
    "fails": []
   },
   "simply-smp": {
-   "checks": 4,
-   "up": 3,
+   "checks": 5,
+   "up": 4,
    "ms": [
     515,
     984,
-    340
+    340,
+    593
    ],
    "fails": [
     {
@@ -136,12 +145,13 @@
    ]
   },
   "watmores": {
-   "checks": 4,
-   "up": 3,
+   "checks": 5,
+   "up": 4,
    "ms": [
     575,
     896,
-    331
+    331,
+    398
    ],
    "fails": [
     {
@@ -152,12 +162,13 @@
    ]
   },
   "foundry-live": {
-   "checks": 4,
-   "up": 3,
+   "checks": 5,
+   "up": 4,
    "ms": [
     749,
     1259,
-    560
+    560,
+    682
    ],
    "fails": [
     {

@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "checkedAt": "2026-12-20T10:44:11.959Z",
+ "checkedAt": "2026-12-20T11:04:15.270Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
@@ -185,7 +185,7 @@
   "watmores": {
    "ssl": {
     "validTo": "2027-03-14T10:45:31.000Z",
-    "daysLeft": 84,
+    "daysLeft": 83,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
