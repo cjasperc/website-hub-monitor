@@ -1,0 +1,207 @@
+{
+ "checkedAt": "2026-12-20T02:28:33.951Z",
+ "lighthouse": "13.6.0",
+ "finalUrl": "https://scalperfection.co.uk/",
+ "speed": 70,
+ "accessibility": 91,
+ "best_practices": 77,
+ "seo": 100,
+ "fcp_s": 3.45,
+ "lcp_s": 3.45,
+ "si_s": 3.45,
+ "tbt_ms": 540,
+ "cls": 0,
+ "payload_kib": 7873,
+ "requests": 149,
+ "fix_first": "Render-blocking requests",
+ "fix_saving": "1,040 ms",
+ "opportunities": [
+  {
+   "id": "render-blocking-insight",
+   "title": "Render-blocking requests",
+   "saving": "1,040 ms"
+  },
+  {
+   "id": "cache-insight",
+   "title": "Use efficient cache lifetimes",
+   "saving": "674 KiB"
+  },
+  {
+   "id": "unused-css-rules",
+   "title": "Reduce unused CSS",
+   "saving": "76 KiB"
+  },
+  {
+   "id": "unused-javascript",
+   "title": "Reduce unused JavaScript",
+   "saving": "661 KiB"
+  },
+  {
+   "id": "image-delivery-insight",
+   "title": "Improve image delivery",
+   "saving": "79 KiB"
+  },
+  {
+   "id": "legacy-javascript-insight",
+   "title": "Legacy JavaScript",
+   "saving": "21 KiB"
+  }
+ ],
+ "seo_issues": "",
+ "lcp_element": "<h1 class=\"sp-h1\">",
+ "heaviest": [
+  {
+   "file": "360_*.ts",
+   "count": 4,
+   "kib": 3622
+  },
+  {
+   "file": "240_*.ts",
+   "count": 3,
+   "kib": 1544
+  },
+  {
+   "file": "frame_*.jpg",
+   "count": 3,
+   "kib": 555
+  },
+  {
+   "file": "js",
+   "count": 3,
+   "kib": 521
+  },
+  {
+   "file": "es6-689f2e43ae.min.js",
+   "count": 4,
+   "kib": 198
+  }
+ ],
+ "failing": {
+  "performance": [
+   {
+    "id": "cache-insight",
+    "title": "Use efficient cache lifetimes",
+    "display": "Est savings of 674 KiB"
+   },
+   {
+    "id": "duplicated-javascript-insight",
+    "title": "Duplicated JavaScript",
+    "display": "Est savings of 2 KiB"
+   },
+   {
+    "id": "forced-reflow-insight",
+    "title": "Forced reflow",
+    "display": ""
+   },
+   {
+    "id": "image-delivery-insight",
+    "title": "Improve image delivery",
+    "display": "Est savings of 79 KiB"
+   },
+   {
+    "id": "legacy-javascript-insight",
+    "title": "Legacy JavaScript",
+    "display": "Est savings of 21 KiB"
+   },
+   {
+    "id": "network-dependency-tree-insight",
+    "title": "Network dependency tree",
+    "display": ""
+   },
+   {
+    "id": "render-blocking-insight",
+    "title": "Render-blocking requests",
+    "display": "Est savings of 1,040 ms"
+   },
+   {
+    "id": "unminified-css",
+    "title": "Minify CSS",
+    "display": "Est savings of 4 KiB"
+   },
+   {
+    "id": "unused-css-rules",
+    "title": "Reduce unused CSS",
+    "display": "Est savings of 76 KiB"
+   },
+   {
+    "id": "unused-javascript",
+    "title": "Reduce unused JavaScript",
+    "display": "Est savings of 661 KiB"
+   },
+   {
+    "id": "total-byte-weight",
+    "title": "Avoid enormous network payloads",
+    "display": "Total size was 7,873 KiB"
+   },
+   {
+    "id": "bootup-time",
+    "title": "Reduce JavaScript execution time",
+    "display": "1.4 s"
+   },
+   {
+    "id": "mainthread-work-breakdown",
+    "title": "Minimize main-thread work",
+    "display": "2.9 s"
+   },
+   {
+    "id": "unsized-images",
+    "title": "Image elements do not have explicit `width` and `height`",
+    "display": ""
+   }
+  ],
+  "accessibility": [
+   {
+    "id": "color-contrast",
+    "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+    "display": ""
+   },
+   {
+    "id": "heading-order",
+    "title": "Heading elements are not in a sequentially-descending order",
+    "display": ""
+   },
+   {
+    "id": "skip-link",
+    "title": "Skip links are not focusable.",
+    "display": ""
+   },
+   {
+    "id": "landmark-one-main",
+    "title": "Document does not have a main landmark.",
+    "display": ""
+   }
+  ],
+  "best-practices": [
+   {
+    "id": "third-party-cookies",
+    "title": "Uses third-party cookies",
+    "display": "2 cookies found"
+   },
+   {
+    "id": "valid-source-maps",
+    "title": "Missing source maps for large first-party JavaScript",
+    "display": ""
+   },
+   {
+    "id": "inspector-issues",
+    "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+    "display": ""
+   }
+  ],
+  "seo": []
+ },
+ "siteId": "scalperfection",
+ "site": "ScalPerfection",
+ "page": "Home",
+ "pageKey": "home",
+ "url": "https://scalperfection.co.uk/",
+ "device": "mobile",
+ "request": null,
+ "status": "ok",
+ "runs": [
+  64,
+  70,
+  71
+ ],
+ "note": ""
+}
