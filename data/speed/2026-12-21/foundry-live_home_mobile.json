@@ -1,0 +1,125 @@
+{
+ "checkedAt": "2026-12-21T01:35:11.206Z",
+ "lighthouse": "13.6.0",
+ "finalUrl": "https://foundrywatch.co/",
+ "speed": 75,
+ "accessibility": 100,
+ "best_practices": 100,
+ "seo": 100,
+ "fcp_s": 1.2,
+ "lcp_s": 5.33,
+ "si_s": 5.26,
+ "tbt_ms": 130,
+ "cls": 0.009,
+ "payload_kib": 1244,
+ "requests": 24,
+ "fix_first": "Render-blocking requests",
+ "fix_saving": "150 ms",
+ "opportunities": [
+  {
+   "id": "render-blocking-insight",
+   "title": "Render-blocking requests",
+   "saving": "150 ms"
+  },
+  {
+   "id": "unused-css-rules",
+   "title": "Reduce unused CSS",
+   "saving": "11 KiB"
+  },
+  {
+   "id": "unminified-javascript",
+   "title": "Minify JavaScript",
+   "saving": "10 KiB"
+  },
+  {
+   "id": "image-delivery-insight",
+   "title": "Improve image delivery",
+   "saving": "59 KiB"
+  }
+ ],
+ "seo_issues": "",
+ "lcp_element": "<p class=\"hero__lead is-on\" data-hero-step=\"0\">",
+ "heaviest": [
+  {
+   "file": "frame_0001.jpg",
+   "count": 1,
+   "kib": 365
+  },
+  {
+   "file": "macro-beam-2560.webp",
+   "count": 1,
+   "kib": 291
+  },
+  {
+   "file": "wear-site-3-960.webp",
+   "count": 1,
+   "kib": 117
+  },
+  {
+   "file": "barlow-latin-*.woff2",
+   "count": 4,
+   "kib": 87
+  },
+  {
+   "file": "archivo-latin.woff2",
+   "count": 1,
+   "kib": 58
+  }
+ ],
+ "failing": {
+  "performance": [
+   {
+    "id": "image-delivery-insight",
+    "title": "Improve image delivery",
+    "display": "Est savings of 59 KiB"
+   },
+   {
+    "id": "lcp-breakdown-insight",
+    "title": "LCP breakdown",
+    "display": ""
+   },
+   {
+    "id": "network-dependency-tree-insight",
+    "title": "Network dependency tree",
+    "display": ""
+   },
+   {
+    "id": "render-blocking-insight",
+    "title": "Render-blocking requests",
+    "display": "Est savings of 150 ms"
+   },
+   {
+    "id": "unminified-javascript",
+    "title": "Minify JavaScript",
+    "display": "Est savings of 10 KiB"
+   },
+   {
+    "id": "unused-css-rules",
+    "title": "Reduce unused CSS",
+    "display": "Est savings of 11 KiB"
+   },
+   {
+    "id": "mainthread-work-breakdown",
+    "title": "Minimize main-thread work",
+    "display": "2.8 s"
+   }
+  ],
+  "accessibility": [],
+  "best-practices": [],
+  "seo": []
+ },
+ "siteId": "foundry-live",
+ "site": "Foundry Watch Co.",
+ "page": "Home",
+ "pageKey": "home",
+ "url": "https://foundrywatch.co/",
+ "device": "mobile",
+ "request": null,
+ "status": "ok",
+ "runs": [
+  75,
+  75,
+  76
+ ],
+ "note": ""
+}
