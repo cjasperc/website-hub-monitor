@@ -2,112 +2,123 @@
  "date": "2026-12-21",
  "sites": {
   "payroll-protect": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     734,
     606,
-    641
+    641,
+    596
    ],
    "fails": []
   },
   "foundry": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     243,
     248,
-    237
+    237,
+    224
    ],
    "fails": []
   },
   "puure-digital": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     599,
     497,
-    581
+    581,
+    514
    ],
    "fails": []
   },
   "beams-braces": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     928,
     748,
-    883
+    883,
+    267
    ],
    "fails": []
   },
   "gilson-bailey": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     999,
     660,
-    973
+    973,
+    595
    ],
    "fails": []
   },
   "tardis-networks": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     771,
     609,
-    675
+    675,
+    682
    ],
    "fails": []
   },
   "comsure": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     835,
     994,
-    1132
+    1132,
+    563
    ],
    "fails": []
   },
   "scalperfection": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     863,
     700,
-    875
+    875,
+    628
    ],
    "fails": []
   },
   "simply-smp": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     774,
     496,
-    928
+    928,
+    443
    ],
    "fails": []
   },
   "watmores": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     876,
     600,
-    870
+    870,
+    444
    ],
    "fails": []
   },
   "foundry-live": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     1159,
     780,
-    1277
+    1277,
+    753
    ],
    "fails": []
   }
