@@ -1,0 +1,154 @@
+{
+ "status": "ok",
+ "checkedAt": "2026-12-21T10:32:01.316Z",
+ "minutes": 1.8,
+ "tool": "unlighthouse",
+ "device": "mobile",
+ "pages": 8,
+ "limit": 60,
+ "average": {
+  "performance": 90,
+  "accessibility": 99,
+  "bestPractices": 100,
+  "seo": 91
+ },
+ "slowest": [
+  {
+   "path": "/book",
+   "performance": 64,
+   "accessibility": 97,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 8.3,
+   "cls": 0
+  },
+  {
+   "path": "/",
+   "performance": 82,
+   "accessibility": 97,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 3.9,
+   "cls": 0
+  },
+  {
+   "path": "/calculator?spend=180000",
+   "performance": 85,
+   "accessibility": 100,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 3.8,
+   "cls": 0
+  },
+  {
+   "path": "/calculator",
+   "performance": 95,
+   "accessibility": 100,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 2.9,
+   "cls": 0
+  },
+  {
+   "path": "/installation",
+   "performance": 95,
+   "accessibility": 100,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 2.9,
+   "cls": 0
+  }
+ ],
+ "seoProblems": [
+  {
+   "id": "is-crawlable",
+   "title": "Page is blocked from indexing",
+   "pages": [
+    "/privacy",
+    "/proposal/"
+   ]
+  },
+  {
+   "id": "meta-description",
+   "title": "Document does not have a meta description",
+   "pages": [
+    "/proposal/"
+   ]
+  }
+ ],
+ "broken": [],
+ "routes": [
+  {
+   "path": "/",
+   "performance": 82,
+   "accessibility": 97,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 3.9,
+   "cls": 0
+  },
+  {
+   "path": "/book",
+   "performance": 64,
+   "accessibility": 97,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 8.3,
+   "cls": 0
+  },
+  {
+   "path": "/calculator",
+   "performance": 95,
+   "accessibility": 100,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 2.9,
+   "cls": 0
+  },
+  {
+   "path": "/calculator?spend=180000",
+   "performance": 85,
+   "accessibility": 100,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 3.8,
+   "cls": 0
+  },
+  {
+   "path": "/installation",
+   "performance": 95,
+   "accessibility": 100,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 2.9,
+   "cls": 0
+  },
+  {
+   "path": "/privacy",
+   "performance": 96,
+   "accessibility": 100,
+   "bestPractices": 100,
+   "seo": 66,
+   "lcp_s": 2.2,
+   "cls": 0.045
+  },
+  {
+   "path": "/proposal/",
+   "performance": 99,
+   "accessibility": 97,
+   "bestPractices": 100,
+   "seo": 58,
+   "lcp_s": 2,
+   "cls": 0
+  },
+  {
+   "path": "/start",
+   "performance": 100,
+   "accessibility": 100,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 1.4,
+   "cls": 0
+  }
+ ]
+}

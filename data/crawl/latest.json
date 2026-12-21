@@ -2,14 +2,14 @@
  "sites": {
   "payroll-protect": {
    "status": "ok",
-   "checkedAt": "2026-12-19T03:05:38.318Z",
-   "minutes": 1.6,
+   "checkedAt": "2026-12-21T10:32:01.316Z",
+   "minutes": 1.8,
    "tool": "unlighthouse",
    "device": "mobile",
    "pages": 8,
    "limit": 60,
    "average": {
-    "performance": 91,
+    "performance": 90,
     "accessibility": 99,
     "bestPractices": 100,
     "seo": 91
@@ -17,16 +17,16 @@
    "slowest": [
     {
      "path": "/book",
-     "performance": 68,
+     "performance": 64,
      "accessibility": 97,
      "bestPractices": 100,
      "seo": 100,
-     "lcp_s": 8.6,
+     "lcp_s": 8.3,
      "cls": 0
     },
     {
      "path": "/",
-     "performance": 84,
+     "performance": 82,
      "accessibility": 97,
      "bestPractices": 100,
      "seo": 100,
@@ -34,25 +34,25 @@
      "cls": 0
     },
     {
-     "path": "/calculator",
-     "performance": 90,
+     "path": "/calculator?spend=180000",
+     "performance": 85,
      "accessibility": 100,
      "bestPractices": 100,
      "seo": 100,
-     "lcp_s": 3.4,
+     "lcp_s": 3.8,
+     "cls": 0
+    },
+    {
+     "path": "/calculator",
+     "performance": 95,
+     "accessibility": 100,
+     "bestPractices": 100,
+     "seo": 100,
+     "lcp_s": 2.9,
      "cls": 0
     },
     {
      "path": "/installation",
-     "performance": 93,
-     "accessibility": 100,
-     "bestPractices": 100,
-     "seo": 100,
-     "lcp_s": 3.1,
-     "cls": 0
-    },
-    {
-     "path": "/calculator?spend=180000",
      "performance": 95,
      "accessibility": 100,
      "bestPractices": 100,
@@ -79,18 +79,18 @@
     }
    ],
    "broken": [],
-   "file": "data/crawl/2026-12-19/payroll-protect.json"
+   "file": "data/crawl/2026-12-21/payroll-protect.json"
   },
   "foundry": {
    "status": "ok",
-   "checkedAt": "2026-12-19T03:07:40.373Z",
-   "minutes": 2,
+   "checkedAt": "2026-12-21T10:34:05.532Z",
+   "minutes": 2.1,
    "tool": "unlighthouse",
    "device": "mobile",
    "pages": 21,
    "limit": 60,
    "average": {
-    "performance": 93,
+    "performance": 91,
     "accessibility": 96,
     "bestPractices": 100,
     "seo": 69
@@ -102,44 +102,44 @@
      "accessibility": 97,
      "bestPractices": 100,
      "seo": 69,
-     "lcp_s": 22.7,
+     "lcp_s": 21.1,
      "cls": 0.014
     },
     {
-     "path": "/wear-the-work/",
-     "performance": 77,
-     "accessibility": 96,
-     "bestPractices": 100,
-     "seo": 69,
-     "lcp_s": 3.9,
-     "cls": 0.208
-    },
-    {
      "path": "/engraving/",
-     "performance": 82,
+     "performance": 79,
      "accessibility": 96,
      "bestPractices": 96,
      "seo": 69,
      "lcp_s": 3.8,
-     "cls": 0.035
-    },
-    {
-     "path": "/foreman-45/",
-     "performance": 82,
-     "accessibility": 97,
-     "bestPractices": 100,
-     "seo": 69,
-     "lcp_s": 4.7,
      "cls": 0
     },
     {
-     "path": "/privacy/",
-     "performance": 89,
+     "path": "/story/",
+     "performance": 80,
      "accessibility": 96,
      "bestPractices": 100,
-     "seo": 61,
-     "lcp_s": 1.6,
-     "cls": 0.217
+     "seo": 69,
+     "lcp_s": 3.9,
+     "cls": 0.168
+    },
+    {
+     "path": "/foreman-45/",
+     "performance": 83,
+     "accessibility": 97,
+     "bestPractices": 100,
+     "seo": 69,
+     "lcp_s": 4.6,
+     "cls": 0
+    },
+    {
+     "path": "/shop/",
+     "performance": 84,
+     "accessibility": 96,
+     "bestPractices": 100,
+     "seo": 69,
+     "lcp_s": 3.4,
+     "cls": 0.175
     }
    ],
    "seoProblems": [
@@ -149,10 +149,6 @@
      "pages": [
       "/chronograph/",
       "/companies/",
-      "/contact/",
-      "/contact/",
-      "/contact/",
-      "/contact/",
       "/contact/",
       "/engraving/",
       "/foreman-45/",
@@ -179,18 +175,18 @@
     }
    ],
    "broken": [],
-   "file": "data/crawl/2026-12-19/foundry.json"
+   "file": "data/crawl/2026-12-21/foundry.json"
   },
   "puure-digital": {
    "status": "ok",
-   "checkedAt": "2026-12-19T03:08:31.070Z",
-   "minutes": 0.8,
+   "checkedAt": "2026-12-21T10:34:58.831Z",
+   "minutes": 0.9,
    "tool": "unlighthouse",
    "device": "mobile",
    "pages": 7,
    "limit": 60,
    "average": {
-    "performance": 89,
+    "performance": 91,
     "accessibility": 92,
     "bestPractices": 99,
     "seo": 100
@@ -202,81 +198,99 @@
      "accessibility": 93,
      "bestPractices": 100,
      "seo": 100,
-     "lcp_s": 9.8,
-     "cls": 0
-    },
-    {
-     "path": "/book",
-     "performance": 80,
-     "accessibility": 90,
-     "bestPractices": 96,
-     "seo": 100,
-     "lcp_s": 4.9,
+     "lcp_s": 9.9,
      "cls": 0
     },
     {
      "path": "/",
-     "performance": 86,
+     "performance": 87,
      "accessibility": 89,
      "bestPractices": 100,
      "seo": 100,
-     "lcp_s": 2.7,
+     "lcp_s": 2.6,
      "cls": 0
     },
     {
      "path": "/about",
-     "performance": 92,
+     "performance": 94,
      "accessibility": 92,
      "bestPractices": 100,
      "seo": 100,
-     "lcp_s": 3.1,
+     "lcp_s": 2.9,
      "cls": 0
     },
     {
      "path": "/lead-engine",
-     "performance": 95,
+     "performance": 94,
      "accessibility": 93,
      "bestPractices": 100,
      "seo": 100,
-     "lcp_s": 2.7,
+     "lcp_s": 2.9,
+     "cls": 0
+    },
+    {
+     "path": "/book",
+     "performance": 95,
+     "accessibility": 90,
+     "bestPractices": 96,
+     "seo": 100,
+     "lcp_s": 2.8,
      "cls": 0
     }
    ],
    "seoProblems": [],
    "broken": [],
-   "file": "data/crawl/2026-12-19/puure-digital.json"
+   "file": "data/crawl/2026-12-21/puure-digital.json"
   },
   "beams-braces": {
    "status": "ok",
-   "checkedAt": "2026-12-19T13:01:42.117Z",
-   "minutes": 2.3,
+   "checkedAt": "2026-12-21T10:37:56.849Z",
+   "minutes": 3,
    "tool": "unlighthouse",
    "device": "mobile",
    "pages": 14,
    "limit": 60,
    "average": {
-    "performance": 87,
+    "performance": 86,
     "accessibility": 100,
     "bestPractices": 100,
     "seo": 100
    },
    "slowest": [
     {
+     "path": "/",
+     "performance": 76,
+     "accessibility": 100,
+     "bestPractices": 100,
+     "seo": 100,
+     "lcp_s": 4.2,
+     "cls": 0.034
+    },
+    {
      "path": "/about",
+     "performance": 80,
+     "accessibility": 100,
+     "bestPractices": 100,
+     "seo": 100,
+     "lcp_s": 3.8,
+     "cls": 0
+    },
+    {
+     "path": "/trex-signature",
      "performance": 82,
      "accessibility": 100,
      "bestPractices": 100,
      "seo": 100,
-     "lcp_s": 4.1,
+     "lcp_s": 4.9,
      "cls": 0
     },
     {
-     "path": "/",
+     "path": "/buckinghamshire",
      "performance": 83,
      "accessibility": 100,
      "bestPractices": 100,
      "seo": 100,
-     "lcp_s": 4,
+     "lcp_s": 4.1,
      "cls": 0
     },
     {
@@ -287,29 +301,11 @@
      "seo": 100,
      "lcp_s": 4.7,
      "cls": 0
-    },
-    {
-     "path": "/contact",
-     "performance": 86,
-     "accessibility": 100,
-     "bestPractices": 100,
-     "seo": 100,
-     "lcp_s": 4,
-     "cls": 0
-    },
-    {
-     "path": "/trex-signature",
-     "performance": 86,
-     "accessibility": 100,
-     "bestPractices": 100,
-     "seo": 100,
-     "lcp_s": 4.1,
-     "cls": 0
     }
    ],
    "seoProblems": [],
    "broken": [],
-   "file": "data/crawl/2026-12-19/beams-braces.json"
+   "file": "data/crawl/2026-12-21/beams-braces.json"
   },
   "gilson-bailey": {
    "status": "ok",
@@ -439,6 +435,6 @@
    "file": "data/crawl/2026-12-19/scalperfection.json"
   }
  },
- "date": "2026-12-19",
- "checkedAt": "2026-12-19T13:02:58.841Z"
+ "date": "2026-12-21",
+ "checkedAt": "2026-12-21T10:37:56.849Z"
 }
