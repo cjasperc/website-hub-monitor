@@ -2,7 +2,7 @@
  "date": "2026-12-21",
  "sites": {
   "payroll-protect": {
-   "checks": 7,
+   "checks": 8,
    "up": 7,
    "ms": [
     734,
@@ -13,10 +13,16 @@
     583,
     492
    ],
-   "fails": []
+   "fails": [
+    {
+     "at": "2026-12-21T23:39:12.621Z",
+     "status": 0,
+     "error": "UND_ERR_CONNECT_TIMEOUT"
+    }
+   ]
   },
   "foundry": {
-   "checks": 7,
+   "checks": 8,
    "up": 7,
    "ms": [
     243,
@@ -27,10 +33,16 @@
     219,
     185
    ],
-   "fails": []
+   "fails": [
+    {
+     "at": "2026-12-21T23:39:12.621Z",
+     "status": 0,
+     "error": "ETIMEDOUT"
+    }
+   ]
   },
   "puure-digital": {
-   "checks": 7,
+   "checks": 8,
    "up": 7,
    "ms": [
     599,
@@ -41,10 +53,16 @@
     518,
     474
    ],
-   "fails": []
+   "fails": [
+    {
+     "at": "2026-12-21T23:39:12.621Z",
+     "status": 0,
+     "error": "UND_ERR_CONNECT_TIMEOUT"
+    }
+   ]
   },
   "beams-braces": {
-   "checks": 7,
+   "checks": 8,
    "up": 7,
    "ms": [
     928,
@@ -55,11 +73,17 @@
     334,
     657
    ],
-   "fails": []
+   "fails": [
+    {
+     "at": "2026-12-21T23:39:12.621Z",
+     "status": 403,
+     "error": "HTTP 403"
+    }
+   ]
   },
   "gilson-bailey": {
-   "checks": 7,
-   "up": 7,
+   "checks": 8,
+   "up": 8,
    "ms": [
     999,
     660,
@@ -67,12 +91,13 @@
     595,
     5826,
     3396,
-    870
+    870,
+    1021
    ],
    "fails": []
   },
   "tardis-networks": {
-   "checks": 7,
+   "checks": 8,
    "up": 7,
    "ms": [
     771,
@@ -83,10 +108,16 @@
     582,
     557
    ],
-   "fails": []
+   "fails": [
+    {
+     "at": "2026-12-21T23:39:12.621Z",
+     "status": 0,
+     "error": "UND_ERR_CONNECT_TIMEOUT"
+    }
+   ]
   },
   "comsure": {
-   "checks": 7,
+   "checks": 8,
    "up": 7,
    "ms": [
     835,
@@ -97,11 +128,17 @@
     694,
     616
    ],
-   "fails": []
+   "fails": [
+    {
+     "at": "2026-12-21T23:39:12.621Z",
+     "status": 403,
+     "error": "HTTP 403"
+    }
+   ]
   },
   "scalperfection": {
-   "checks": 7,
-   "up": 7,
+   "checks": 8,
+   "up": 8,
    "ms": [
     863,
     700,
@@ -109,12 +146,13 @@
     628,
     821,
     605,
-    617
+    617,
+    1122
    ],
    "fails": []
   },
   "simply-smp": {
-   "checks": 7,
+   "checks": 8,
    "up": 7,
    "ms": [
     774,
@@ -125,10 +163,16 @@
     385,
     578
    ],
-   "fails": []
+   "fails": [
+    {
+     "at": "2026-12-21T23:39:12.621Z",
+     "status": 0,
+     "error": "ETIMEDOUT"
+    }
+   ]
   },
   "watmores": {
-   "checks": 7,
+   "checks": 8,
    "up": 7,
    "ms": [
     876,
@@ -139,10 +183,16 @@
     392,
     615
    ],
-   "fails": []
+   "fails": [
+    {
+     "at": "2026-12-21T23:39:12.621Z",
+     "status": 0,
+     "error": "ETIMEDOUT"
+    }
+   ]
   },
   "foundry-live": {
-   "checks": 7,
+   "checks": 8,
    "up": 7,
    "ms": [
     1159,
@@ -153,7 +203,13 @@
     745,
     994
    ],
-   "fails": []
+   "fails": [
+    {
+     "at": "2026-12-21T23:39:12.621Z",
+     "status": 0,
+     "error": "UND_ERR_CONNECT_TIMEOUT"
+    }
+   ]
   }
  }
 }
