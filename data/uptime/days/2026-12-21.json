@@ -2,134 +2,145 @@
  "date": "2026-12-21",
  "sites": {
   "payroll-protect": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     734,
     606,
     641,
     596,
-    588
+    588,
+    583
    ],
    "fails": []
   },
   "foundry": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     243,
     248,
     237,
     224,
-    167
+    167,
+    219
    ],
    "fails": []
   },
   "puure-digital": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     599,
     497,
     581,
     514,
-    537
+    537,
+    518
    ],
    "fails": []
   },
   "beams-braces": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     928,
     748,
     883,
     267,
-    314
+    314,
+    334
    ],
    "fails": []
   },
   "gilson-bailey": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     999,
     660,
     973,
     595,
-    5826
+    5826,
+    3396
    ],
    "fails": []
   },
   "tardis-networks": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     771,
     609,
     675,
     682,
-    727
+    727,
+    582
    ],
    "fails": []
   },
   "comsure": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     835,
     994,
     1132,
     563,
-    852
+    852,
+    694
    ],
    "fails": []
   },
   "scalperfection": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     863,
     700,
     875,
     628,
-    821
+    821,
+    605
    ],
    "fails": []
   },
   "simply-smp": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     774,
     496,
     928,
     443,
-    507
+    507,
+    385
    ],
    "fails": []
   },
   "watmores": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     876,
     600,
     870,
     444,
-    501
+    501,
+    392
    ],
    "fails": []
   },
   "foundry-live": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     1159,
     780,
     1277,
     753,
-    884
+    884,
+    745
    ],
    "fails": []
   }

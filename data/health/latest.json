@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "checkedAt": "2026-12-21T13:27:30.301Z",
+ "checkedAt": "2026-12-21T14:57:22.302Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
@@ -88,17 +88,17 @@
     "daysLeft": 44,
     "issuer": "Let's Encrypt"
    },
-   "status": 0,
+   "status": 200,
    "headers": {
     "hsts": false,
     "csp": false,
     "nosniff": false,
-    "frame": false,
+    "frame": true,
     "referrer": false
    },
-   "server": "",
+   "server": "LiteSpeed",
    "httpsRedirect": false,
-   "robots": 0,
+   "robots": 200,
    "sitemap": 200,
    "xRobots": ""
   },
