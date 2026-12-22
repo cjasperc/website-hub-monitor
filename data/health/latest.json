@@ -1,11 +1,11 @@
 {
  "date": "2026-12-22",
- "checkedAt": "2026-12-22T04:18:26.193Z",
+ "checkedAt": "2026-12-22T12:35:43.490Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
     "validTo": "2027-02-02T11:30:00.000Z",
-    "daysLeft": 42,
+    "daysLeft": 41,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -45,7 +45,7 @@
   "puure-digital": {
    "ssl": {
     "validTo": "2027-03-03T11:58:26.000Z",
-    "daysLeft": 71,
+    "daysLeft": 70,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -65,7 +65,7 @@
   "beams-braces": {
    "ssl": {
     "validTo": "2027-03-07T09:15:46.000Z",
-    "daysLeft": 75,
+    "daysLeft": 74,
     "issuer": "Google Trust Services"
    },
    "status": 200,
@@ -105,7 +105,7 @@
   "tardis-networks": {
    "ssl": {
     "validTo": "2027-02-22T12:30:05.000Z",
-    "daysLeft": 62,
+    "daysLeft": 61,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -185,7 +185,7 @@
   "watmores": {
    "ssl": {
     "validTo": "2027-03-14T10:45:31.000Z",
-    "daysLeft": 82,
+    "daysLeft": 81,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
