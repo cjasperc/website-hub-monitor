@@ -1,0 +1,120 @@
+{
+ "checkedAt": "2026-12-22T04:32:32.947Z",
+ "lighthouse": "13.6.0",
+ "finalUrl": "https://foundrywatch.co/",
+ "speed": 73,
+ "accessibility": 100,
+ "best_practices": 100,
+ "seo": 100,
+ "fcp_s": 1.24,
+ "lcp_s": 5.36,
+ "si_s": 5.5,
+ "tbt_ms": 194,
+ "cls": 0.009,
+ "payload_kib": 1055,
+ "requests": 24,
+ "fix_first": "Improve image delivery",
+ "fix_saving": "59 KiB",
+ "opportunities": [
+  {
+   "id": "image-delivery-insight",
+   "title": "Improve image delivery",
+   "saving": "59 KiB"
+  },
+  {
+   "id": "unused-css-rules",
+   "title": "Reduce unused CSS",
+   "saving": "11 KiB"
+  },
+  {
+   "id": "unminified-javascript",
+   "title": "Minify JavaScript",
+   "saving": "10 KiB"
+  }
+ ],
+ "seo_issues": "",
+ "lcp_element": "<p class=\"hero__lead is-on\" data-hero-step=\"0\">",
+ "heaviest": [
+  {
+   "file": "frame_0001.jpg",
+   "count": 1,
+   "kib": 365
+  },
+  {
+   "file": "wear-site-3-960.webp",
+   "count": 1,
+   "kib": 117
+  },
+  {
+   "file": "macro-beam-2560.webp",
+   "count": 1,
+   "kib": 102
+  },
+  {
+   "file": "barlow-latin-*.woff2",
+   "count": 4,
+   "kib": 87
+  },
+  {
+   "file": "archivo-latin.woff2",
+   "count": 1,
+   "kib": 58
+  }
+ ],
+ "failing": {
+  "performance": [
+   {
+    "id": "image-delivery-insight",
+    "title": "Improve image delivery",
+    "display": "Est savings of 59 KiB"
+   },
+   {
+    "id": "lcp-breakdown-insight",
+    "title": "LCP breakdown",
+    "display": ""
+   },
+   {
+    "id": "network-dependency-tree-insight",
+    "title": "Network dependency tree",
+    "display": ""
+   },
+   {
+    "id": "render-blocking-insight",
+    "title": "Render-blocking requests",
+    "display": ""
+   },
+   {
+    "id": "unminified-javascript",
+    "title": "Minify JavaScript",
+    "display": "Est savings of 10 KiB"
+   },
+   {
+    "id": "unused-css-rules",
+    "title": "Reduce unused CSS",
+    "display": "Est savings of 11 KiB"
+   },
+   {
+    "id": "mainthread-work-breakdown",
+    "title": "Minimize main-thread work",
+    "display": "3.7 s"
+   }
+  ],
+  "accessibility": [],
+  "best-practices": [],
+  "seo": []
+ },
+ "siteId": "foundry-live",
+ "site": "Foundry Watch Co.",
+ "page": "Home",
+ "pageKey": "home",
+ "url": "https://foundrywatch.co/",
+ "device": "mobile",
+ "request": null,
+ "status": "ok",
+ "runs": [
+  73,
+  73,
+  74
+ ],
+ "note": ""
+}

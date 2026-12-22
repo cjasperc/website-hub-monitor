@@ -1,6 +1,6 @@
 {
- "date": "2026-12-21",
- "checkedAt": "2026-12-21T14:57:22.302Z",
+ "date": "2026-12-22",
+ "checkedAt": "2026-12-22T04:18:26.193Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
@@ -85,7 +85,7 @@
   "gilson-bailey": {
    "ssl": {
     "validTo": "2027-02-03T17:00:06.000Z",
-    "daysLeft": 44,
+    "daysLeft": 43,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -125,7 +125,7 @@
   "comsure": {
    "ssl": {
     "validTo": "2027-02-10T23:39:58.000Z",
-    "daysLeft": 51,
+    "daysLeft": 50,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -145,7 +145,7 @@
   "scalperfection": {
    "ssl": {
     "validTo": "2027-02-05T16:40:03.000Z",
-    "daysLeft": 46,
+    "daysLeft": 45,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -165,7 +165,7 @@
   "simply-smp": {
    "ssl": {
     "validTo": "2027-01-24T17:53:33.000Z",
-    "daysLeft": 34,
+    "daysLeft": 33,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -205,7 +205,7 @@
   "foundry-live": {
    "ssl": {
     "validTo": "2027-02-22T17:29:08.000Z",
-    "daysLeft": 63,
+    "daysLeft": 62,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
