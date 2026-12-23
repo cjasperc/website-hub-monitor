@@ -2,134 +2,145 @@
  "date": "2026-12-23",
  "sites": {
   "payroll-protect": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     530,
     529,
     501,
     644,
-    593
+    593,
+    507
    ],
    "fails": []
   },
   "foundry": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     268,
     216,
     695,
     230,
-    208
+    208,
+    216
    ],
    "fails": []
   },
   "puure-digital": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     488,
     449,
     480,
     528,
-    437
+    437,
+    490
    ],
    "fails": []
   },
   "beams-braces": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     670,
     753,
     741,
     303,
-    257
+    257,
+    246
    ],
    "fails": []
   },
   "gilson-bailey": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     842,
     1477,
     3718,
     3385,
-    3358
+    3358,
+    4319
    ],
    "fails": []
   },
   "tardis-networks": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     575,
     675,
     482,
     660,
-    606
+    606,
+    518
    ],
    "fails": []
   },
   "comsure": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     770,
     1134,
     885,
     642,
-    564
+    564,
+    462
    ],
    "fails": []
   },
   "scalperfection": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     788,
     1065,
     506,
     725,
-    632
+    632,
+    565
    ],
    "fails": []
   },
   "simply-smp": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     643,
     701,
     646,
     369,
-    373
+    373,
+    345
    ],
    "fails": []
   },
   "watmores": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     694,
     759,
     702,
     370,
-    376
+    376,
+    350
    ],
    "fails": []
   },
   "foundry-live": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     994,
     1097,
     662,
     757,
-    591
+    591,
+    589
    ],
    "fails": []
   }
