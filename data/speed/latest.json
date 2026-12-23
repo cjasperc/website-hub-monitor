@@ -1,7 +1,7 @@
 {
- "date": "2026-12-22",
- "startedAt": "2026-12-22T04:18:51.343Z",
- "finishedAt": "2026-12-22T04:33:28.214Z",
+ "date": "2026-12-23",
+ "startedAt": "2026-12-23T10:57:46.996Z",
+ "finishedAt": "2026-12-23T11:00:17.413Z",
  "request": null,
  "files": [
   "data/speed/2026-12-22/payroll-protect_home_mobile.json",
@@ -20,11 +20,11 @@
   "data/speed/2026-12-22/comsure_home_desktop.json",
   "data/speed/2026-12-22/scalperfection_home_mobile.json",
   "data/speed/2026-12-22/scalperfection_home_desktop.json",
-  "data/speed/2026-12-22/simply-smp_home_mobile.json",
-  "data/speed/2026-12-22/simply-smp_home_desktop.json",
-  "data/speed/2026-12-22/watmores_home_mobile.json",
-  "data/speed/2026-12-22/watmores_home_desktop.json",
-  "data/speed/2026-12-22/foundry-live_home_mobile.json",
-  "data/speed/2026-12-22/foundry-live_home_desktop.json"
+  "data/speed/2026-12-23/simply-smp_home_mobile.json",
+  "data/speed/2026-12-23/simply-smp_home_desktop.json",
+  "data/speed/2026-12-23/watmores_home_mobile.json",
+  "data/speed/2026-12-23/watmores_home_desktop.json",
+  "data/speed/2026-12-23/foundry-live_home_mobile.json",
+  "data/speed/2026-12-23/foundry-live_home_desktop.json"
  ]
 }
