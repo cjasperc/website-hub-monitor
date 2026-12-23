@@ -1,0 +1,133 @@
+{
+ "checkedAt": "2026-12-23T04:22:29.268Z",
+ "lighthouse": "13.6.0",
+ "finalUrl": "https://www.gilsonbailey.co.uk/",
+ "speed": 99,
+ "accessibility": 96,
+ "best_practices": 96,
+ "seo": 92,
+ "fcp_s": 1.66,
+ "lcp_s": 1.66,
+ "si_s": 1.68,
+ "tbt_ms": 52,
+ "cls": 0,
+ "payload_kib": 64,
+ "requests": 4,
+ "fix_first": "Document request latency",
+ "fix_saving": "25 KiB",
+ "opportunities": [
+  {
+   "id": "document-latency-insight",
+   "title": "Document request latency",
+   "saving": "25 KiB"
+  },
+  {
+   "id": "unminified-javascript",
+   "title": "Minify JavaScript",
+   "saving": "8 KiB"
+  },
+  {
+   "id": "unminified-css",
+   "title": "Minify CSS",
+   "saving": "5 KiB"
+  },
+  {
+   "id": "cache-insight",
+   "title": "Use efficient cache lifetimes",
+   "saving": "4 KiB"
+  }
+ ],
+ "seo_issues": "robots.txt is not valid",
+ "lcp_element": "<li class=\"item\">",
+ "heaviest": [
+  {
+   "file": "www.gilsonbailey.co.uk",
+   "count": 1,
+   "kib": 37
+  },
+  {
+   "file": "altcha.min.js",
+   "count": 1,
+   "kib": 21
+  },
+  {
+   "file": "cpguard-logo.svg",
+   "count": 1,
+   "kib": 6
+  },
+  {
+   "file": "favicon.ico",
+   "count": 1,
+   "kib": 0
+  }
+ ],
+ "failing": {
+  "performance": [
+   {
+    "id": "cache-insight",
+    "title": "Use efficient cache lifetimes",
+    "display": "Est savings of 4 KiB"
+   },
+   {
+    "id": "document-latency-insight",
+    "title": "Document request latency",
+    "display": "Est savings of 25 KiB"
+   },
+   {
+    "id": "network-dependency-tree-insight",
+    "title": "Network dependency tree",
+    "display": ""
+   },
+   {
+    "id": "unminified-css",
+    "title": "Minify CSS",
+    "display": "Est savings of 5 KiB"
+   },
+   {
+    "id": "unminified-javascript",
+    "title": "Minify JavaScript",
+    "display": "Est savings of 8 KiB"
+   },
+   {
+    "id": "unsized-images",
+    "title": "Image elements do not have explicit `width` and `height`",
+    "display": ""
+   }
+  ],
+  "accessibility": [
+   {
+    "id": "aria-hidden-focus",
+    "title": "`[aria-hidden=\"true\"]` elements contain focusable descendents",
+    "display": ""
+   }
+  ],
+  "best-practices": [
+   {
+    "id": "errors-in-console",
+    "title": "Browser errors were logged to the console",
+    "display": ""
+   }
+  ],
+  "seo": [
+   {
+    "id": "robots-txt",
+    "title": "robots.txt is not valid",
+    "display": ""
+   }
+  ]
+ },
+ "siteId": "gilson-bailey",
+ "site": "Gilson Bailey",
+ "page": "Home",
+ "pageKey": "home",
+ "url": "https://www.gilsonbailey.co.uk/",
+ "device": "mobile",
+ "request": null,
+ "status": "ok",
+ "runs": [
+  99,
+  99,
+  99
+ ],
+ "note": ""
+}

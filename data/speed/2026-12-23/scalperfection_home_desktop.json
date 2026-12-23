@@ -1,0 +1,93 @@
+{
+ "checkedAt": "2026-12-23T04:38:15.262Z",
+ "lighthouse": "13.6.0",
+ "finalUrl": "https://scalperfection.co.uk/",
+ "speed": 100,
+ "accessibility": 94,
+ "best_practices": 96,
+ "seo": 82,
+ "fcp_s": 0.28,
+ "lcp_s": 0.28,
+ "si_s": 0.53,
+ "tbt_ms": 0,
+ "cls": 0,
+ "payload_kib": 13,
+ "requests": 2,
+ "fix_first": "Document request latency",
+ "fix_saving": "8 KiB",
+ "opportunities": [
+  {
+   "id": "document-latency-insight",
+   "title": "Document request latency",
+   "saving": "8 KiB"
+  }
+ ],
+ "seo_issues": "Document does not have a meta description; robots.txt is not valid",
+ "lcp_element": "<div id=\"text\">",
+ "heaviest": [
+  {
+   "file": "scalperfection.co.uk",
+   "count": 1,
+   "kib": 12
+  },
+  {
+   "file": "z0f76a1d14fd21a8fb5fd0d03e0fdc3d3cedae52f",
+   "count": 1,
+   "kib": 1
+  }
+ ],
+ "failing": {
+  "performance": [
+   {
+    "id": "document-latency-insight",
+    "title": "Document request latency",
+    "display": "Est savings of 8 KiB"
+   },
+   {
+    "id": "network-dependency-tree-insight",
+    "title": "Network dependency tree",
+    "display": ""
+   }
+  ],
+  "accessibility": [
+   {
+    "id": "landmark-one-main",
+    "title": "Document does not have a main landmark.",
+    "display": ""
+   }
+  ],
+  "best-practices": [
+   {
+    "id": "errors-in-console",
+    "title": "Browser errors were logged to the console",
+    "display": ""
+   }
+  ],
+  "seo": [
+   {
+    "id": "meta-description",
+    "title": "Document does not have a meta description",
+    "display": ""
+   },
+   {
+    "id": "robots-txt",
+    "title": "robots.txt is not valid",
+    "display": "141 errors found"
+   }
+  ]
+ },
+ "siteId": "scalperfection",
+ "site": "ScalPerfection",
+ "page": "Home",
+ "pageKey": "home",
+ "url": "https://scalperfection.co.uk/",
+ "device": "desktop",
+ "request": null,
+ "status": "ok",
+ "runs": [
+  100,
+  100,
+  100
+ ],
+ "note": ""
+}
