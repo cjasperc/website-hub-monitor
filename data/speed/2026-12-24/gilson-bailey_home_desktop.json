@@ -1,0 +1,136 @@
+{
+ "checkedAt": "2026-12-24T03:38:33.521Z",
+ "lighthouse": "13.6.0",
+ "finalUrl": "https://www.gilsonbailey.co.uk/",
+ "speed": 97,
+ "accessibility": 91,
+ "best_practices": 73,
+ "seo": 91,
+ "fcp_s": 0.67,
+ "lcp_s": 0.67,
+ "si_s": 1.64,
+ "tbt_ms": 0,
+ "cls": 0,
+ "payload_kib": 503,
+ "requests": 20,
+ "fix_first": "Reduce unused JavaScript",
+ "fix_saving": "172 KiB",
+ "opportunities": [
+  {
+   "id": "unused-javascript",
+   "title": "Reduce unused JavaScript",
+   "saving": "172 KiB"
+  },
+  {
+   "id": "image-delivery-insight",
+   "title": "Improve image delivery",
+   "saving": "12 KiB"
+  },
+  {
+   "id": "cache-insight",
+   "title": "Use efficient cache lifetimes",
+   "saving": "0 KiB"
+  },
+  {
+   "id": "font-display-insight",
+   "title": "Font display",
+   "saving": "10 ms"
+  }
+ ],
+ "seo_issues": "Document does not have a meta description",
+ "lcp_element": "<h3 class=\"title\">",
+ "heaviest": [
+  {
+   "file": "recaptcha__en.js",
+   "count": 4,
+   "kib": 360
+  },
+  {
+   "file": "styles__ltr.css",
+   "count": 2,
+   "kib": 35
+  },
+  {
+   "file": "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2",
+   "count": 2,
+   "kib": 34
+  },
+  {
+   "file": "anchor",
+   "count": 1,
+   "kib": 29
+  },
+  {
+   "file": "payload",
+   "count": 1,
+   "kib": 27
+  }
+ ],
+ "failing": {
+  "performance": [
+   {
+    "id": "cache-insight",
+    "title": "Use efficient cache lifetimes",
+    "display": "Est savings of 0 KiB"
+   },
+   {
+    "id": "font-display-insight",
+    "title": "Font display",
+    "display": "Est savings of 10 ms"
+   },
+   {
+    "id": "image-delivery-insight",
+    "title": "Improve image delivery",
+    "display": "Est savings of 12 KiB"
+   },
+   {
+    "id": "unused-javascript",
+    "title": "Reduce unused JavaScript",
+    "display": "Est savings of 172 KiB"
+   }
+  ],
+  "accessibility": [
+   {
+    "id": "html-has-lang",
+    "title": "`<html>` element does not have a `[lang]` attribute",
+    "display": ""
+   }
+  ],
+  "best-practices": [
+   {
+    "id": "third-party-cookies",
+    "title": "Uses third-party cookies",
+    "display": "1 cookie found"
+   },
+   {
+    "id": "errors-in-console",
+    "title": "Browser errors were logged to the console",
+    "display": ""
+   },
+   {
+    "id": "inspector-issues",
+    "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+    "display": ""
+   }
+  ],
+  "seo": [
+   {
+    "id": "meta-description",
+    "title": "Document does not have a meta description",
+    "display": ""
+   }
+  ]
+ },
+ "siteId": "gilson-bailey",
+ "site": "Gilson Bailey",
+ "page": "Home",
+ "pageKey": "home",
+ "url": "https://www.gilsonbailey.co.uk/",
+ "device": "desktop",
+ "request": null,
+ "status": "ok",
+ "runs": [
+  97
+ ],
+ "note": "2 of 3 runs failed: Runtime error encountered: Chrome prevented page load with an interstitial. Make sure you are testing the correct URL and that the server is properly responding to all requests."
+}

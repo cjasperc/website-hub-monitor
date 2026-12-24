@@ -1,0 +1,12 @@
+{
+ "siteId": "comsure",
+ "site": "ComSure",
+ "page": "Home",
+ "pageKey": "home",
+ "url": "https://comsure.uk/",
+ "device": "desktop",
+ "request": null,
+ "status": "error",
+ "checkedAt": "2026-12-24T03:53:10.989Z",
+ "note": "Runtime error encountered: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 401)"
+}

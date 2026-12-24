@@ -1,0 +1,12 @@
+{
+ "siteId": "beams-braces",
+ "site": "Beams & Braces",
+ "page": "Home",
+ "pageKey": "home",
+ "url": "https://beamsandbraces.co.uk/",
+ "device": "desktop",
+ "request": null,
+ "status": "error",
+ "checkedAt": "2026-12-24T03:37:53.841Z",
+ "note": "Runtime error encountered: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+}
