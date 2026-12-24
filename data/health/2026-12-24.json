@@ -1,11 +1,11 @@
 {
  "date": "2026-12-24",
- "checkedAt": "2026-12-24T09:55:50.544Z",
+ "checkedAt": "2026-12-24T12:20:06.715Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
     "validTo": "2027-02-02T11:30:00.000Z",
-    "daysLeft": 40,
+    "daysLeft": 39,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -45,7 +45,7 @@
   "puure-digital": {
    "ssl": {
     "validTo": "2027-03-03T11:58:26.000Z",
-    "daysLeft": 69,
+    "daysLeft": 68,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -185,7 +185,7 @@
   "watmores": {
    "ssl": {
     "validTo": "2027-03-14T10:45:31.000Z",
-    "daysLeft": 80,
+    "daysLeft": 79,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
