@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "checkedAt": "2026-12-24T12:20:06.715Z",
+ "checkedAt": "2026-12-24T12:44:36.235Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
@@ -105,7 +105,7 @@
   "tardis-networks": {
    "ssl": {
     "validTo": "2027-02-22T12:30:05.000Z",
-    "daysLeft": 60,
+    "daysLeft": 59,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
