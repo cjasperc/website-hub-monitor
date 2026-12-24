@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "checkedAt": "2026-12-24T12:44:36.235Z",
+ "checkedAt": "2026-12-24T13:41:46.373Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
@@ -25,7 +25,7 @@
   "foundry": {
    "ssl": {
     "validTo": "2027-02-04T12:52:22.000Z",
-    "daysLeft": 42,
+    "daysLeft": 41,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
