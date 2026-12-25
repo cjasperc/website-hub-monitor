@@ -1,11 +1,11 @@
 {
  "date": "2026-12-25",
- "checkedAt": "2026-12-25T09:24:51.896Z",
+ "checkedAt": "2026-12-25T12:05:45.041Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
     "validTo": "2027-02-02T11:30:00.000Z",
-    "daysLeft": 39,
+    "daysLeft": 38,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -45,7 +45,7 @@
   "puure-digital": {
    "ssl": {
     "validTo": "2027-03-03T11:58:26.000Z",
-    "daysLeft": 68,
+    "daysLeft": 67,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -151,13 +151,13 @@
    "status": 200,
    "headers": {
     "hsts": false,
-    "csp": false,
-    "nosniff": false,
-    "frame": false,
-    "referrer": false
+    "csp": true,
+    "nosniff": true,
+    "frame": true,
+    "referrer": true
    },
-   "server": "LiteSpeed",
-   "httpsRedirect": true,
+   "server": "nginx/1.31.9",
+   "httpsRedirect": false,
    "robots": 200,
    "sitemap": 200,
    "xRobots": ""
@@ -185,7 +185,7 @@
   "watmores": {
    "ssl": {
     "validTo": "2027-03-14T10:45:31.000Z",
-    "daysLeft": 79,
+    "daysLeft": 78,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
