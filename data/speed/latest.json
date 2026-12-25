@@ -1,7 +1,7 @@
 {
- "date": "2026-12-24",
- "startedAt": "2026-12-24T09:56:16.578Z",
- "finishedAt": "2026-12-24T09:58:49.431Z",
+ "date": "2026-12-25",
+ "startedAt": "2026-12-25T09:25:16.894Z",
+ "finishedAt": "2026-12-25T09:29:22.449Z",
  "request": null,
  "files": [
   "data/speed/2026-12-22/payroll-protect_home_mobile.json",
@@ -18,13 +18,13 @@
   "data/speed/2026-12-22/tardis-networks_home_desktop.json",
   "data/speed/2026-12-22/comsure_home_mobile.json",
   "data/speed/2026-12-22/comsure_home_desktop.json",
-  "data/speed/2026-12-22/scalperfection_home_mobile.json",
-  "data/speed/2026-12-22/scalperfection_home_desktop.json",
-  "data/speed/2026-12-24/simply-smp_home_mobile.json",
-  "data/speed/2026-12-24/simply-smp_home_desktop.json",
-  "data/speed/2026-12-24/watmores_home_mobile.json",
-  "data/speed/2026-12-24/watmores_home_desktop.json",
-  "data/speed/2026-12-24/foundry-live_home_mobile.json",
-  "data/speed/2026-12-24/foundry-live_home_desktop.json"
+  "data/speed/2026-12-25/scalperfection_home_mobile.json",
+  "data/speed/2026-12-25/scalperfection_home_desktop.json",
+  "data/speed/2026-12-25/simply-smp_home_mobile.json",
+  "data/speed/2026-12-25/simply-smp_home_desktop.json",
+  "data/speed/2026-12-25/watmores_home_mobile.json",
+  "data/speed/2026-12-25/watmores_home_desktop.json",
+  "data/speed/2026-12-25/foundry-live_home_mobile.json",
+  "data/speed/2026-12-25/foundry-live_home_desktop.json"
  ]
 }
