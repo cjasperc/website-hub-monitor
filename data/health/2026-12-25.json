@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "checkedAt": "2026-12-25T12:05:45.041Z",
+ "checkedAt": "2026-12-25T12:32:17.346Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
@@ -99,13 +99,13 @@
    "server": "LiteSpeed",
    "httpsRedirect": false,
    "robots": 200,
-   "sitemap": 200,
+   "sitemap": 0,
    "xRobots": ""
   },
   "tardis-networks": {
    "ssl": {
     "validTo": "2027-02-22T12:30:05.000Z",
-    "daysLeft": 59,
+    "daysLeft": 58,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -151,13 +151,13 @@
    "status": 200,
    "headers": {
     "hsts": false,
-    "csp": true,
-    "nosniff": true,
-    "frame": true,
-    "referrer": true
+    "csp": false,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
    },
-   "server": "nginx/1.31.9",
-   "httpsRedirect": false,
+   "server": "LiteSpeed",
+   "httpsRedirect": true,
    "robots": 200,
    "sitemap": 200,
    "xRobots": ""
