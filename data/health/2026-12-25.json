@@ -1,0 +1,212 @@
+{
+ "date": "2026-12-25",
+ "checkedAt": "2026-12-25T02:26:24.991Z",
+ "sites": {
+  "payroll-protect": {
+   "ssl": {
+    "error": "Timed out"
+   },
+   "status": 0,
+   "headers": {
+    "hsts": false,
+    "csp": false,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
+   },
+   "server": "",
+   "httpsRedirect": false,
+   "robots": 0,
+   "sitemap": 0,
+   "xRobots": ""
+  },
+  "foundry": {
+   "ssl": {
+    "error": "ETIMEDOUT"
+   },
+   "status": 0,
+   "headers": {
+    "hsts": false,
+    "csp": false,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
+   },
+   "server": "",
+   "httpsRedirect": false,
+   "robots": 0,
+   "sitemap": 0,
+   "xRobots": ""
+  },
+  "puure-digital": {
+   "ssl": {
+    "error": "Timed out"
+   },
+   "status": 0,
+   "headers": {
+    "hsts": false,
+    "csp": false,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
+   },
+   "server": "",
+   "httpsRedirect": false,
+   "robots": 0,
+   "sitemap": 0,
+   "xRobots": ""
+  },
+  "beams-braces": {
+   "ssl": {
+    "validTo": "2027-03-07T09:15:46.000Z",
+    "daysLeft": 72,
+    "issuer": "Google Trust Services"
+   },
+   "status": 200,
+   "headers": {
+    "hsts": true,
+    "csp": true,
+    "nosniff": true,
+    "frame": true,
+    "referrer": true
+   },
+   "server": "cloudflare",
+   "httpsRedirect": true,
+   "robots": 200,
+   "sitemap": 200,
+   "xRobots": ""
+  },
+  "gilson-bailey": {
+   "ssl": {
+    "validTo": "2027-02-03T17:00:06.000Z",
+    "daysLeft": 40,
+    "issuer": "Let's Encrypt"
+   },
+   "status": 200,
+   "headers": {
+    "hsts": false,
+    "csp": false,
+    "nosniff": false,
+    "frame": true,
+    "referrer": false
+   },
+   "server": "LiteSpeed",
+   "httpsRedirect": false,
+   "robots": 200,
+   "sitemap": 200,
+   "xRobots": ""
+  },
+  "tardis-networks": {
+   "ssl": {
+    "error": "Timed out"
+   },
+   "status": 0,
+   "headers": {
+    "hsts": false,
+    "csp": false,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
+   },
+   "server": "",
+   "httpsRedirect": false,
+   "robots": 0,
+   "sitemap": 0,
+   "xRobots": ""
+  },
+  "comsure": {
+   "ssl": {
+    "validTo": "2027-02-10T23:39:58.000Z",
+    "daysLeft": 47,
+    "issuer": "Let's Encrypt"
+   },
+   "status": 200,
+   "headers": {
+    "hsts": false,
+    "csp": false,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
+   },
+   "server": "nginx/1.30.7",
+   "httpsRedirect": false,
+   "robots": 200,
+   "sitemap": 404,
+   "xRobots": ""
+  },
+  "scalperfection": {
+   "ssl": {
+    "validTo": "2027-02-05T16:40:03.000Z",
+    "daysLeft": 42,
+    "issuer": "Let's Encrypt"
+   },
+   "status": 200,
+   "headers": {
+    "hsts": false,
+    "csp": true,
+    "nosniff": true,
+    "frame": true,
+    "referrer": true
+   },
+   "server": "nginx/1.31.9",
+   "httpsRedirect": false,
+   "robots": 200,
+   "sitemap": 200,
+   "xRobots": ""
+  },
+  "simply-smp": {
+   "ssl": {
+    "error": "ETIMEDOUT"
+   },
+   "status": 0,
+   "headers": {
+    "hsts": false,
+    "csp": false,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
+   },
+   "server": "",
+   "httpsRedirect": false,
+   "robots": 0,
+   "sitemap": 0,
+   "xRobots": ""
+  },
+  "watmores": {
+   "ssl": {
+    "error": "ETIMEDOUT"
+   },
+   "status": 0,
+   "headers": {
+    "hsts": false,
+    "csp": false,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
+   },
+   "server": "",
+   "httpsRedirect": false,
+   "robots": 0,
+   "sitemap": 0,
+   "xRobots": ""
+  },
+  "foundry-live": {
+   "ssl": {
+    "error": "Timed out"
+   },
+   "status": 0,
+   "headers": {
+    "hsts": false,
+    "csp": false,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
+   },
+   "server": "",
+   "httpsRedirect": false,
+   "robots": 0,
+   "sitemap": 0,
+   "xRobots": ""
+  }
+ }
+}

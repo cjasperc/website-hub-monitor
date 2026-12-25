@@ -1,0 +1,12 @@
+{
+ "siteId": "tardis-networks",
+ "site": "Tardis Networks",
+ "page": "Home",
+ "pageKey": "home",
+ "url": "https://tardisnetworks.uk/",
+ "device": "desktop",
+ "request": null,
+ "status": "error",
+ "checkedAt": "2026-12-25T03:24:46.964Z",
+ "note": "Runtime error encountered: The page did not paint any content. Please ensure you keep the browser window in the foreground during the load and try again. (NO_FCP)"
+}
