@@ -1,0 +1,128 @@
+{
+ "checkedAt": "2026-12-26T01:56:58.726Z",
+ "lighthouse": "13.6.0",
+ "finalUrl": "https://www.gilsonbailey.co.uk/",
+ "speed": 98,
+ "accessibility": 91,
+ "best_practices": 73,
+ "seo": 91,
+ "fcp_s": 1,
+ "lcp_s": 1,
+ "si_s": 3.65,
+ "tbt_ms": 96,
+ "cls": 0.006,
+ "payload_kib": 508,
+ "requests": 20,
+ "fix_first": "Reduce unused JavaScript",
+ "fix_saving": "172 KiB",
+ "opportunities": [
+  {
+   "id": "unused-javascript",
+   "title": "Reduce unused JavaScript",
+   "saving": "172 KiB"
+  },
+  {
+   "id": "cache-insight",
+   "title": "Use efficient cache lifetimes",
+   "saving": "0 KiB"
+  },
+  {
+   "id": "font-display-insight",
+   "title": "Font display",
+   "saving": "10 ms"
+  }
+ ],
+ "seo_issues": "Document does not have a meta description",
+ "lcp_element": "<h3 class=\"title\">",
+ "heaviest": [
+  {
+   "file": "recaptcha__en.js",
+   "count": 4,
+   "kib": 360
+  },
+  {
+   "file": "styles__ltr.css",
+   "count": 2,
+   "kib": 35
+  },
+  {
+   "file": "KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBHMdazQ.woff2",
+   "count": 2,
+   "kib": 34
+  },
+  {
+   "file": "payload",
+   "count": 1,
+   "kib": 32
+  },
+  {
+   "file": "anchor",
+   "count": 1,
+   "kib": 29
+  }
+ ],
+ "failing": {
+  "performance": [
+   {
+    "id": "cache-insight",
+    "title": "Use efficient cache lifetimes",
+    "display": "Est savings of 0 KiB"
+   },
+   {
+    "id": "font-display-insight",
+    "title": "Font display",
+    "display": "Est savings of 10 ms"
+   },
+   {
+    "id": "unused-javascript",
+    "title": "Reduce unused JavaScript",
+    "display": "Est savings of 172 KiB"
+   }
+  ],
+  "accessibility": [
+   {
+    "id": "html-has-lang",
+    "title": "`<html>` element does not have a `[lang]` attribute",
+    "display": ""
+   }
+  ],
+  "best-practices": [
+   {
+    "id": "third-party-cookies",
+    "title": "Uses third-party cookies",
+    "display": "1 cookie found"
+   },
+   {
+    "id": "errors-in-console",
+    "title": "Browser errors were logged to the console",
+    "display": ""
+   },
+   {
+    "id": "inspector-issues",
+    "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+    "display": ""
+   }
+  ],
+  "seo": [
+   {
+    "id": "meta-description",
+    "title": "Document does not have a meta description",
+    "display": ""
+   }
+  ]
+ },
+ "siteId": "gilson-bailey",
+ "site": "Gilson Bailey",
+ "page": "Home",
+ "pageKey": "home",
+ "url": "https://www.gilsonbailey.co.uk/",
+ "device": "mobile",
+ "request": null,
+ "status": "ok",
+ "runs": [
+  97,
+  98,
+  98
+ ],
+ "note": ""
+}

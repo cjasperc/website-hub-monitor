@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "checkedAt": "2026-12-25T13:34:07.146Z",
+ "date": "2026-12-26",
+ "checkedAt": "2026-12-26T01:50:31.525Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
@@ -85,7 +85,7 @@
   "gilson-bailey": {
    "ssl": {
     "validTo": "2027-02-03T17:00:06.000Z",
-    "daysLeft": 40,
+    "daysLeft": 39,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -99,7 +99,7 @@
    "server": "LiteSpeed",
    "httpsRedirect": false,
    "robots": 200,
-   "sitemap": 0,
+   "sitemap": 200,
    "xRobots": ""
   },
   "tardis-networks": {
@@ -125,7 +125,7 @@
   "comsure": {
    "ssl": {
     "validTo": "2027-02-10T23:39:58.000Z",
-    "daysLeft": 47,
+    "daysLeft": 46,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -145,27 +145,27 @@
   "scalperfection": {
    "ssl": {
     "validTo": "2027-02-05T16:40:03.000Z",
-    "daysLeft": 42,
+    "daysLeft": 41,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
    "headers": {
     "hsts": false,
-    "csp": false,
-    "nosniff": false,
-    "frame": false,
-    "referrer": false
+    "csp": true,
+    "nosniff": true,
+    "frame": true,
+    "referrer": true
    },
-   "server": "LiteSpeed",
-   "httpsRedirect": true,
+   "server": "nginx/1.31.9",
+   "httpsRedirect": false,
    "robots": 200,
    "sitemap": 200,
    "xRobots": ""
   },
   "simply-smp": {
    "ssl": {
-    "validTo": "2027-01-24T17:53:33.000Z",
-    "daysLeft": 30,
+    "validTo": "2027-03-25T17:09:04.000Z",
+    "daysLeft": 89,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -205,7 +205,7 @@
   "foundry-live": {
    "ssl": {
     "validTo": "2027-02-22T17:29:08.000Z",
-    "daysLeft": 59,
+    "daysLeft": 58,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
