@@ -2,145 +2,156 @@
  "date": "2026-12-26",
  "sites": {
   "payroll-protect": {
-   "checks": 6,
-   "up": 6,
+   "checks": 7,
+   "up": 7,
    "ms": [
     2139,
     465,
     648,
     486,
     413,
-    467
+    467,
+    542
    ],
    "fails": []
   },
   "foundry": {
-   "checks": 6,
-   "up": 6,
+   "checks": 7,
+   "up": 7,
    "ms": [
     730,
     150,
     279,
     163,
     132,
-    202
+    202,
+    217
    ],
    "fails": []
   },
   "puure-digital": {
-   "checks": 6,
-   "up": 6,
+   "checks": 7,
+   "up": 7,
    "ms": [
     566,
     377,
     503,
     376,
     366,
-    606
+    606,
+    427
    ],
    "fails": []
   },
   "beams-braces": {
-   "checks": 6,
-   "up": 6,
+   "checks": 7,
+   "up": 7,
    "ms": [
     913,
     681,
     881,
     617,
     218,
-    261
+    261,
+    829
    ],
    "fails": []
   },
   "gilson-bailey": {
-   "checks": 6,
-   "up": 6,
+   "checks": 7,
+   "up": 7,
    "ms": [
     972,
     390,
     974,
     3884,
     3472,
-    3336
+    3336,
+    890
    ],
    "fails": []
   },
   "tardis-networks": {
-   "checks": 6,
-   "up": 6,
+   "checks": 7,
+   "up": 7,
    "ms": [
     647,
     498,
     710,
     486,
     385,
-    667
+    667,
+    574
    ],
    "fails": []
   },
   "comsure": {
-   "checks": 6,
-   "up": 6,
+   "checks": 7,
+   "up": 7,
    "ms": [
     789,
     401,
     1109,
     585,
     509,
-    561
+    561,
+    995
    ],
    "fails": []
   },
   "scalperfection": {
-   "checks": 6,
-   "up": 6,
+   "checks": 7,
+   "up": 7,
    "ms": [
     950,
     516,
     991,
     469,
     364,
-    582
+    582,
+    635
    ],
    "fails": []
   },
   "simply-smp": {
-   "checks": 6,
-   "up": 6,
+   "checks": 7,
+   "up": 7,
    "ms": [
     1145,
     312,
     1242,
     294,
     271,
-    460
+    460,
+    594
    ],
    "fails": []
   },
   "watmores": {
-   "checks": 6,
-   "up": 6,
+   "checks": 7,
+   "up": 7,
    "ms": [
     1197,
     335,
     1033,
     281,
     278,
-    451
+    451,
+    661
    ],
    "fails": []
   },
   "foundry-live": {
-   "checks": 6,
-   "up": 6,
+   "checks": 7,
+   "up": 7,
    "ms": [
     1147,
     613,
     1317,
     596,
     552,
-    654
+    654,
+    925
    ],
    "fails": []
   }
