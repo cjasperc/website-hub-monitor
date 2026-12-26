@@ -1,11 +1,11 @@
 {
  "date": "2026-12-26",
- "checkedAt": "2026-12-26T01:50:31.525Z",
+ "checkedAt": "2026-12-26T11:36:52.019Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
     "validTo": "2027-02-02T11:30:00.000Z",
-    "daysLeft": 38,
+    "daysLeft": 37,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -65,7 +65,7 @@
   "beams-braces": {
    "ssl": {
     "validTo": "2027-03-07T09:15:46.000Z",
-    "daysLeft": 71,
+    "daysLeft": 70,
     "issuer": "Google Trust Services"
    },
    "status": 200,
@@ -151,13 +151,13 @@
    "status": 200,
    "headers": {
     "hsts": false,
-    "csp": true,
-    "nosniff": true,
-    "frame": true,
-    "referrer": true
+    "csp": false,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
    },
-   "server": "nginx/1.31.9",
-   "httpsRedirect": false,
+   "server": "LiteSpeed",
+   "httpsRedirect": true,
    "robots": 200,
    "sitemap": 200,
    "xRobots": ""
@@ -185,7 +185,7 @@
   "watmores": {
    "ssl": {
     "validTo": "2027-03-14T10:45:31.000Z",
-    "daysLeft": 78,
+    "daysLeft": 77,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
