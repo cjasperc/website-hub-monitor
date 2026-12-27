@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "checkedAt": "2026-12-27T11:43:33.686Z",
+ "checkedAt": "2026-12-27T11:59:53.763Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
@@ -45,7 +45,7 @@
   "puure-digital": {
    "ssl": {
     "validTo": "2027-03-03T11:58:26.000Z",
-    "daysLeft": 66,
+    "daysLeft": 65,
     "issuer": "Let's Encrypt"
    },
    "status": 200,

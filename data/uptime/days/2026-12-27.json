@@ -2,12 +2,13 @@
  "date": "2026-12-27",
  "sites": {
   "payroll-protect": {
-   "checks": 4,
-   "up": 3,
+   "checks": 5,
+   "up": 4,
    "ms": [
     733,
     599,
-    572
+    572,
+    695
    ],
    "fails": [
     {
@@ -18,12 +19,13 @@
    ]
   },
   "foundry": {
-   "checks": 4,
-   "up": 3,
+   "checks": 5,
+   "up": 4,
    "ms": [
     489,
     233,
-    159
+    159,
+    223
    ],
    "fails": [
     {
@@ -34,12 +36,13 @@
    ]
   },
   "puure-digital": {
-   "checks": 4,
-   "up": 3,
+   "checks": 5,
+   "up": 4,
    "ms": [
     715,
     474,
-    399
+    399,
+    555
    ],
    "fails": [
     {
@@ -50,12 +53,13 @@
    ]
   },
   "beams-braces": {
-   "checks": 4,
-   "up": 3,
+   "checks": 5,
+   "up": 4,
    "ms": [
     1181,
     923,
-    239
+    239,
+    341
    ],
    "fails": [
     {
@@ -66,23 +70,25 @@
    ]
   },
   "gilson-bailey": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "ms": [
     1139,
     666,
     1274,
-    3429
+    3429,
+    2202
    ],
    "fails": []
   },
   "tardis-networks": {
-   "checks": 4,
-   "up": 3,
+   "checks": 5,
+   "up": 4,
    "ms": [
     854,
     772,
-    551
+    551,
+    610
    ],
    "fails": [
     {
@@ -93,12 +99,13 @@
    ]
   },
   "comsure": {
-   "checks": 4,
-   "up": 3,
+   "checks": 5,
+   "up": 4,
    "ms": [
     1394,
     645,
-    637
+    637,
+    570
    ],
    "fails": [
     {
@@ -109,23 +116,25 @@
    ]
   },
   "scalperfection": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "ms": [
     1199,
     822,
     1174,
-    633
+    633,
+    626
    ],
    "fails": []
   },
   "simply-smp": {
-   "checks": 4,
-   "up": 3,
+   "checks": 5,
+   "up": 4,
    "ms": [
     1033,
     601,
-    322
+    322,
+    303
    ],
    "fails": [
     {
@@ -136,12 +145,13 @@
    ]
   },
   "watmores": {
-   "checks": 4,
-   "up": 3,
+   "checks": 5,
+   "up": 4,
    "ms": [
     1154,
     758,
-    328
+    328,
+    295
    ],
    "fails": [
     {
@@ -152,12 +162,13 @@
    ]
   },
   "foundry-live": {
-   "checks": 4,
-   "up": 3,
+   "checks": 5,
+   "up": 4,
    "ms": [
     1410,
     1060,
-    551
+    551,
+    632
    ],
    "fails": [
     {
