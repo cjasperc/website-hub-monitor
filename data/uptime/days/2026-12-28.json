@@ -2,123 +2,134 @@
  "date": "2026-12-28",
  "sites": {
   "payroll-protect": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "ms": [
     669,
     448,
     522,
-    571
+    571,
+    564
    ],
    "fails": []
   },
   "foundry": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "ms": [
     308,
     188,
     258,
-    152
+    152,
+    216
    ],
    "fails": []
   },
   "puure-digital": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "ms": [
     463,
     398,
     425,
-    392
+    392,
+    463
    ],
    "fails": []
   },
   "beams-braces": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "ms": [
     888,
     691,
     838,
-    269
+    269,
+    343
    ],
    "fails": []
   },
   "gilson-bailey": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "ms": [
     821,
     569,
     2791,
-    616
+    616,
+    3363
    ],
    "fails": []
   },
   "tardis-networks": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "ms": [
     669,
     598,
     587,
-    590
+    590,
+    541
    ],
    "fails": []
   },
   "comsure": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "ms": [
     772,
     891,
     1081,
-    537
+    537,
+    495
    ],
    "fails": []
   },
   "scalperfection": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "ms": [
     798,
     489,
     717,
-    517
+    517,
+    568
    ],
    "fails": []
   },
   "simply-smp": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "ms": [
     644,
     441,
     684,
-    356
+    356,
+    385
    ],
    "fails": []
   },
   "watmores": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "ms": [
     694,
     424,
     950,
-    356
+    356,
+    378
    ],
    "fails": []
   },
   "foundry-live": {
-   "checks": 4,
-   "up": 4,
+   "checks": 5,
+   "up": 5,
    "ms": [
     1009,
     743,
     1270,
-    612
+    612,
+    762
    ],
    "fails": []
   }
