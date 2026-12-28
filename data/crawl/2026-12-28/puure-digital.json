@@ -1,0 +1,129 @@
+{
+ "status": "ok",
+ "checkedAt": "2026-12-28T11:29:48.135Z",
+ "minutes": 0.9,
+ "tool": "unlighthouse",
+ "device": "mobile",
+ "pages": 7,
+ "limit": 60,
+ "average": {
+  "performance": 92,
+  "accessibility": 92,
+  "bestPractices": 99,
+  "seo": 100
+ },
+ "slowest": [
+  {
+   "path": "/website-build",
+   "performance": 74,
+   "accessibility": 93,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 9.7,
+   "cls": 0
+  },
+  {
+   "path": "/",
+   "performance": 92,
+   "accessibility": 89,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 2.2,
+   "cls": 0
+  },
+  {
+   "path": "/book",
+   "performance": 94,
+   "accessibility": 90,
+   "bestPractices": 96,
+   "seo": 100,
+   "lcp_s": 2.7,
+   "cls": 0
+  },
+  {
+   "path": "/about",
+   "performance": 95,
+   "accessibility": 92,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 2.8,
+   "cls": 0
+  },
+  {
+   "path": "/lead-engine",
+   "performance": 95,
+   "accessibility": 93,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 2.9,
+   "cls": 0
+  }
+ ],
+ "seoProblems": [],
+ "broken": [],
+ "routes": [
+  {
+   "path": "/",
+   "performance": 92,
+   "accessibility": 89,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 2.2,
+   "cls": 0
+  },
+  {
+   "path": "/about",
+   "performance": 95,
+   "accessibility": 92,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 2.8,
+   "cls": 0
+  },
+  {
+   "path": "/book",
+   "performance": 94,
+   "accessibility": 90,
+   "bestPractices": 96,
+   "seo": 100,
+   "lcp_s": 2.7,
+   "cls": 0
+  },
+  {
+   "path": "/lead-engine",
+   "performance": 95,
+   "accessibility": 93,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 2.9,
+   "cls": 0
+  },
+  {
+   "path": "/organic-content",
+   "performance": 96,
+   "accessibility": 93,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 2.7,
+   "cls": 0
+  },
+  {
+   "path": "/privacy-policy",
+   "performance": 96,
+   "accessibility": 93,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 2.7,
+   "cls": 0
+  },
+  {
+   "path": "/website-build",
+   "performance": 74,
+   "accessibility": 93,
+   "bestPractices": 100,
+   "seo": 100,
+   "lcp_s": 9.7,
+   "cls": 0
+  }
+ ]
+}

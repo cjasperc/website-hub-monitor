@@ -2,14 +2,14 @@
  "sites": {
   "payroll-protect": {
    "status": "ok",
-   "checkedAt": "2026-12-21T10:32:01.316Z",
-   "minutes": 1.8,
+   "checkedAt": "2026-12-28T11:26:41.227Z",
+   "minutes": 1.4,
    "tool": "unlighthouse",
    "device": "mobile",
    "pages": 8,
    "limit": 60,
    "average": {
-    "performance": 90,
+    "performance": 92,
     "accessibility": 99,
     "bestPractices": 100,
     "seo": 91
@@ -17,29 +17,29 @@
    "slowest": [
     {
      "path": "/book",
-     "performance": 64,
+     "performance": 67,
      "accessibility": 97,
      "bestPractices": 100,
      "seo": 100,
-     "lcp_s": 8.3,
+     "lcp_s": 8.2,
      "cls": 0
     },
     {
      "path": "/",
-     "performance": 82,
+     "performance": 86,
      "accessibility": 97,
      "bestPractices": 100,
      "seo": 100,
-     "lcp_s": 3.9,
+     "lcp_s": 3.8,
      "cls": 0
     },
     {
-     "path": "/calculator?spend=180000",
-     "performance": 85,
+     "path": "/installation",
+     "performance": 93,
      "accessibility": 100,
      "bestPractices": 100,
      "seo": 100,
-     "lcp_s": 3.8,
+     "lcp_s": 3.1,
      "cls": 0
     },
     {
@@ -52,7 +52,7 @@
      "cls": 0
     },
     {
-     "path": "/installation",
+     "path": "/calculator?spend=180000",
      "performance": 95,
      "accessibility": 100,
      "bestPractices": 100,
@@ -79,18 +79,18 @@
     }
    ],
    "broken": [],
-   "file": "data/crawl/2026-12-21/payroll-protect.json"
+   "file": "data/crawl/2026-12-28/payroll-protect.json"
   },
   "foundry": {
    "status": "ok",
-   "checkedAt": "2026-12-21T10:34:05.532Z",
-   "minutes": 2.1,
+   "checkedAt": "2026-12-28T11:28:52.491Z",
+   "minutes": 2.2,
    "tool": "unlighthouse",
    "device": "mobile",
    "pages": 21,
    "limit": 60,
    "average": {
-    "performance": 91,
+    "performance": 93,
     "accessibility": 96,
     "bestPractices": 100,
     "seo": 69
@@ -98,39 +98,39 @@
    "slowest": [
     {
      "path": "/",
-     "performance": 71,
+     "performance": 72,
      "accessibility": 97,
      "bestPractices": 100,
      "seo": 69,
-     "lcp_s": 21.1,
-     "cls": 0.014
+     "lcp_s": 18.7,
+     "cls": 0.025
     },
     {
      "path": "/engraving/",
-     "performance": 79,
+     "performance": 74,
      "accessibility": 96,
      "bestPractices": 96,
      "seo": 69,
-     "lcp_s": 3.8,
+     "lcp_s": 3.9,
+     "cls": 0.035
+    },
+    {
+     "path": "/foreman-45/",
+     "performance": 80,
+     "accessibility": 97,
+     "bestPractices": 100,
+     "seo": 69,
+     "lcp_s": 5.2,
      "cls": 0
     },
     {
      "path": "/story/",
-     "performance": 80,
+     "performance": 82,
      "accessibility": 96,
      "bestPractices": 100,
      "seo": 69,
      "lcp_s": 3.9,
-     "cls": 0.168
-    },
-    {
-     "path": "/foreman-45/",
-     "performance": 83,
-     "accessibility": 97,
-     "bestPractices": 100,
-     "seo": 69,
-     "lcp_s": 4.6,
-     "cls": 0
+     "cls": 0.139
     },
     {
      "path": "/shop/",
@@ -138,7 +138,7 @@
      "accessibility": 96,
      "bestPractices": 100,
      "seo": 69,
-     "lcp_s": 3.4,
+     "lcp_s": 3.3,
      "cls": 0.175
     }
    ],
@@ -175,18 +175,18 @@
     }
    ],
    "broken": [],
-   "file": "data/crawl/2026-12-21/foundry.json"
+   "file": "data/crawl/2026-12-28/foundry.json"
   },
   "puure-digital": {
    "status": "ok",
-   "checkedAt": "2026-12-21T10:34:58.831Z",
+   "checkedAt": "2026-12-28T11:29:48.135Z",
    "minutes": 0.9,
    "tool": "unlighthouse",
    "device": "mobile",
    "pages": 7,
    "limit": 60,
    "average": {
-    "performance": 91,
+    "performance": 92,
     "accessibility": 92,
     "bestPractices": 99,
     "seo": 100
@@ -198,81 +198,81 @@
      "accessibility": 93,
      "bestPractices": 100,
      "seo": 100,
-     "lcp_s": 9.9,
+     "lcp_s": 9.7,
      "cls": 0
     },
     {
      "path": "/",
-     "performance": 87,
+     "performance": 92,
      "accessibility": 89,
      "bestPractices": 100,
      "seo": 100,
-     "lcp_s": 2.6,
+     "lcp_s": 2.2,
+     "cls": 0
+    },
+    {
+     "path": "/book",
+     "performance": 94,
+     "accessibility": 90,
+     "bestPractices": 96,
+     "seo": 100,
+     "lcp_s": 2.7,
      "cls": 0
     },
     {
      "path": "/about",
-     "performance": 94,
+     "performance": 95,
      "accessibility": 92,
      "bestPractices": 100,
      "seo": 100,
-     "lcp_s": 2.9,
+     "lcp_s": 2.8,
      "cls": 0
     },
     {
      "path": "/lead-engine",
-     "performance": 94,
+     "performance": 95,
      "accessibility": 93,
      "bestPractices": 100,
      "seo": 100,
      "lcp_s": 2.9,
      "cls": 0
-    },
-    {
-     "path": "/book",
-     "performance": 95,
-     "accessibility": 90,
-     "bestPractices": 96,
-     "seo": 100,
-     "lcp_s": 2.8,
-     "cls": 0
     }
    ],
    "seoProblems": [],
    "broken": [],
-   "file": "data/crawl/2026-12-21/puure-digital.json"
+   "file": "data/crawl/2026-12-28/puure-digital.json"
   },
   "beams-braces": {
    "status": "ok",
-   "checkedAt": "2026-12-21T10:37:56.849Z",
-   "minutes": 3,
+   "checkedAt": "2026-12-28T11:32:26.869Z",
+   "minutes": 2.6,
    "tool": "unlighthouse",
    "device": "mobile",
    "pages": 14,
    "limit": 60,
    "average": {
-    "performance": 86,
+    "performance": 87,
     "accessibility": 100,
-    "bestPractices": 100,
+    "bestPractices": 99,
     "seo": 100
    },
    "slowest": [
     {
-     "path": "/",
-     "performance": 76,
+     "path": "/buckinghamshire",
+     "performance": 81,
      "accessibility": 100,
-     "bestPractices": 100,
+     "bestPractices": 96,
      "seo": 100,
-     "lcp_s": 4.2,
-     "cls": 0.034
+     "lcp_s": 4.6,
+     "cls": 0
     },
     {
      "path": "/about",
-     "performance": 80,
+     "performance": 82,
      "accessibility": 100,
      "bestPractices": 100,
      "seo": 100,
-     "lcp_s": 3.8,
+     "lcp_s": 4.3,
      "cls": 0
     },
     {
@@ -281,16 +281,16 @@
      "accessibility": 100,
      "bestPractices": 100,
      "seo": 100,
-     "lcp_s": 4.9,
+     "lcp_s": 5,
      "cls": 0
     },
     {
-     "path": "/buckinghamshire",
+     "path": "/",
      "performance": 83,
      "accessibility": 100,
      "bestPractices": 100,
      "seo": 100,
-     "lcp_s": 4.1,
+     "lcp_s": 4,
      "cls": 0
     },
     {
@@ -305,12 +305,12 @@
    ],
    "seoProblems": [],
    "broken": [],
-   "file": "data/crawl/2026-12-21/beams-braces.json"
+   "file": "data/crawl/2026-12-28/beams-braces.json"
   },
   "gilson-bailey": {
    "status": "ok",
-   "checkedAt": "2026-12-19T13:02:21.626Z",
-   "minutes": 0.7,
+   "checkedAt": "2026-12-28T11:33:01.786Z",
+   "minutes": 0.6,
    "tool": "unlighthouse",
    "device": "mobile",
    "pages": 1,
@@ -342,11 +342,11 @@
     }
    ],
    "broken": [],
-   "file": "data/crawl/2026-12-19/gilson-bailey.json"
+   "file": "data/crawl/2026-12-28/gilson-bailey.json"
   },
   "tardis-networks": {
    "status": "ok",
-   "checkedAt": "2026-12-19T13:02:39.552Z",
+   "checkedAt": "2026-12-28T11:33:19.989Z",
    "minutes": 0.3,
    "tool": "unlighthouse",
    "device": "mobile",
@@ -371,11 +371,11 @@
    ],
    "seoProblems": [],
    "broken": [],
-   "file": "data/crawl/2026-12-19/tardis-networks.json"
+   "file": "data/crawl/2026-12-28/tardis-networks.json"
   },
   "comsure": {
    "status": "ok",
-   "checkedAt": "2026-12-19T13:02:42.698Z",
+   "checkedAt": "2026-12-28T11:33:23.044Z",
    "minutes": 0.1,
    "tool": "unlighthouse",
    "device": "mobile",
@@ -395,30 +395,66 @@
      "status": 403
     }
    ],
-   "file": "data/crawl/2026-12-19/comsure.json"
+   "file": "data/crawl/2026-12-28/comsure.json"
   },
   "scalperfection": {
    "status": "ok",
-   "checkedAt": "2026-12-19T13:02:58.841Z",
-   "minutes": 0.3,
+   "checkedAt": "2026-12-28T11:43:46.870Z",
+   "minutes": 10.4,
    "tool": "unlighthouse",
    "device": "mobile",
-   "pages": 1,
+   "pages": 59,
    "limit": 60,
    "average": {
-    "performance": 100,
-    "accessibility": 94,
-    "bestPractices": 96,
-    "seo": 82
+    "performance": 78,
+    "accessibility": 93,
+    "bestPractices": 77,
+    "seo": 90
    },
    "slowest": [
     {
+     "path": "/alopecia-solution/",
+     "performance": 57,
+     "accessibility": 95,
+     "bestPractices": 77,
+     "seo": 100,
+     "lcp_s": 7.2,
+     "cls": 0.012
+    },
+    {
+     "path": "/blog/",
+     "performance": 62,
+     "accessibility": 96,
+     "bestPractices": 77,
+     "seo": 92,
+     "lcp_s": 11.1,
+     "cls": 0.189
+    },
+    {
      "path": "/",
-     "performance": 100,
-     "accessibility": 94,
-     "bestPractices": 96,
-     "seo": 82,
-     "lcp_s": 0.8,
+     "performance": 63,
+     "accessibility": 91,
+     "bestPractices": 77,
+     "seo": 100,
+     "lcp_s": 5.8,
+     "cls": 0
+    },
+    {
+     "path": "/folliculitis/",
+     "performance": 66,
+     "accessibility": 95,
+     "bestPractices": 77,
+     "seo": 100,
+     "lcp_s": 8.6,
+     "cls": 0.003
+    },
+    {
+     "path": "/bury-st-edmuds/",
+     "performance": 68,
+     "accessibility": 91,
+     "bestPractices": 77,
+     "seo": 92,
+     "lcp_s": 9.3,
      "cls": 0
     }
    ],
@@ -427,14 +463,79 @@
      "id": "meta-description",
      "title": "Document does not have a meta description",
      "pages": [
-      "/"
+      "/about-us/",
+      "/author/jack/",
+      "/before-and-afters/",
+      "/bishops-stortford/",
+      "/blog/",
+      "/boston/",
+      "/bury-st-edmuds/",
+      "/category/hair-loss-solutions/",
+      "/category/smp-correction-restoration/",
+      "/category/smp-training-education/",
+      "/category/the-smp-edit/",
+      "/colchester/",
+      "/contact-us/",
+      "/elementskit-content/dynamic-content-widget-2c64ce3-48cf75b/",
+      "/elementskit-content/dynamic-content-widget-2c64ce3-887199c/",
+      "/elementskit-content/dynamic-content-widget-2c64ce3-926b1d2/",
+      "/elementskit-content/dynamic-content-widget-2c64ce3-f47228d/",
+      "/elementskit-content/dynamic-content-widget-7413c31-20e3429/",
+      "/elementskit-content/dynamic-content-widget-7413c31-9211b4f/",
+      "/elementskit-content/dynamic-content-widget-7413c31-96ad356/",
+      "/essex/",
+      "/failed-hair-transplant/",
+      "/faqs/",
+      "/felixstowe/",
+      "/great-yarmouth/",
+      "/lesion-removal/",
+      "/lincolnshire/",
+      "/norfolk-fut/",
+      "/norwich/",
+      "/prices-payment/",
+      "/scalp-micropigmentation-scotland/",
+      "/scotland/",
+      "/services/",
+      "/smp-ambassadors/",
+      "/smp-birmingham/",
+      "/smp-cambridge/",
+      "/smp-for-failed-fue/"
+     ]
+    },
+    {
+     "id": "crawlable-anchors",
+     "title": "Links are not crawlable",
+     "pages": [
+      "/causes-of-thinning-hair/",
+      "/emotional-impact-of-hair-loss/",
+      "/failed-hair-transplant-smp/",
+      "/fue-fut-hair-transplant-scars/",
+      "/hair-tattoo-vs-wigs-could-scalp-micropigmentation-be-the-right-wig-alternative/",
+      "/laser-removal-for-smp-what-to-know-before-choosing-scalp-micropigmentation/",
+      "/male-pattern-baldness-treatment-smp-vs-hair-transplants-and-other-options/",
+      "/privacy-policy/",
+      "/scalp-micropigmentation-for-alopecia-what-smp-can-and-cannot-do/",
+      "/scalp-micropigmentation-for-women-the-2026-guide-to-thinning-hair-and-natural-density/"
+     ]
+    },
+    {
+     "id": "is-crawlable",
+     "title": "Page is blocked from indexing",
+     "pages": [
+      "/elementskit-content/dynamic-content-widget-2c64ce3-48cf75b/",
+      "/elementskit-content/dynamic-content-widget-2c64ce3-887199c/",
+      "/elementskit-content/dynamic-content-widget-2c64ce3-926b1d2/",
+      "/elementskit-content/dynamic-content-widget-2c64ce3-f47228d/",
+      "/elementskit-content/dynamic-content-widget-7413c31-20e3429/",
+      "/elementskit-content/dynamic-content-widget-7413c31-9211b4f/",
+      "/elementskit-content/dynamic-content-widget-7413c31-96ad356/"
      ]
     }
    ],
    "broken": [],
-   "file": "data/crawl/2026-12-19/scalperfection.json"
+   "file": "data/crawl/2026-12-28/scalperfection.json"
   }
  },
- "date": "2026-12-21",
- "checkedAt": "2026-12-21T10:37:56.849Z"
+ "date": "2026-12-28",
+ "checkedAt": "2026-12-28T11:43:46.870Z"
 }

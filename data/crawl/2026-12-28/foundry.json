@@ -1,0 +1,286 @@
+{
+ "status": "ok",
+ "checkedAt": "2026-12-28T11:28:52.491Z",
+ "minutes": 2.2,
+ "tool": "unlighthouse",
+ "device": "mobile",
+ "pages": 21,
+ "limit": 60,
+ "average": {
+  "performance": 93,
+  "accessibility": 96,
+  "bestPractices": 100,
+  "seo": 69
+ },
+ "slowest": [
+  {
+   "path": "/",
+   "performance": 72,
+   "accessibility": 97,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 18.7,
+   "cls": 0.025
+  },
+  {
+   "path": "/engraving/",
+   "performance": 74,
+   "accessibility": 96,
+   "bestPractices": 96,
+   "seo": 69,
+   "lcp_s": 3.9,
+   "cls": 0.035
+  },
+  {
+   "path": "/foreman-45/",
+   "performance": 80,
+   "accessibility": 97,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 5.2,
+   "cls": 0
+  },
+  {
+   "path": "/story/",
+   "performance": 82,
+   "accessibility": 96,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 3.9,
+   "cls": 0.139
+  },
+  {
+   "path": "/shop/",
+   "performance": 84,
+   "accessibility": 96,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 3.3,
+   "cls": 0.175
+  }
+ ],
+ "seoProblems": [
+  {
+   "id": "is-crawlable",
+   "title": "Page is blocked from indexing",
+   "pages": [
+    "/chronograph/",
+    "/companies/",
+    "/contact/",
+    "/engraving/",
+    "/foreman-45/",
+    "/",
+    "/privacy/",
+    "/retailers/",
+    "/returns/",
+    "/shipping/",
+    "/shop/",
+    "/size-guide/",
+    "/story/",
+    "/support/",
+    "/terms/",
+    "/warranty/",
+    "/wear-the-work/"
+   ]
+  },
+  {
+   "id": "link-text",
+   "title": "Links do not have descriptive text",
+   "pages": [
+    "/privacy/"
+   ]
+  }
+ ],
+ "broken": [],
+ "routes": [
+  {
+   "path": "/",
+   "performance": 72,
+   "accessibility": 97,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 18.7,
+   "cls": 0.025
+  },
+  {
+   "path": "/chronograph/",
+   "performance": 93,
+   "accessibility": 97,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 3,
+   "cls": 0
+  },
+  {
+   "path": "/companies/",
+   "performance": 99,
+   "accessibility": 96,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 1.6,
+   "cls": 0.005
+  },
+  {
+   "path": "/contact/",
+   "performance": 95,
+   "accessibility": 96,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 2.9,
+   "cls": 0.006
+  },
+  {
+   "path": "/contact/?topic=fit",
+   "performance": 99,
+   "accessibility": 96,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 1.6,
+   "cls": 0.002
+  },
+  {
+   "path": "/contact/?topic=order",
+   "performance": 95,
+   "accessibility": 96,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 2.9,
+   "cls": 0
+  },
+  {
+   "path": "/contact/?topic=retailers",
+   "performance": 99,
+   "accessibility": 96,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 1.6,
+   "cls": 0.002
+  },
+  {
+   "path": "/contact/?topic=warranty",
+   "performance": 99,
+   "accessibility": 96,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 1.6,
+   "cls": 0.002
+  },
+  {
+   "path": "/engraving/",
+   "performance": 74,
+   "accessibility": 96,
+   "bestPractices": 96,
+   "seo": 69,
+   "lcp_s": 3.9,
+   "cls": 0.035
+  },
+  {
+   "path": "/foreman-45/",
+   "performance": 80,
+   "accessibility": 97,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 5.2,
+   "cls": 0
+  },
+  {
+   "path": "/privacy/",
+   "performance": 99,
+   "accessibility": 96,
+   "bestPractices": 100,
+   "seo": 61,
+   "lcp_s": 1.6,
+   "cls": 0.001
+  },
+  {
+   "path": "/retailers/",
+   "performance": 99,
+   "accessibility": 96,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 1.6,
+   "cls": 0.005
+  },
+  {
+   "path": "/returns/",
+   "performance": 100,
+   "accessibility": 96,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 1.5,
+   "cls": 0
+  },
+  {
+   "path": "/shipping/",
+   "performance": 99,
+   "accessibility": 95,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 1.6,
+   "cls": 0.02
+  },
+  {
+   "path": "/shop/",
+   "performance": 84,
+   "accessibility": 96,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 3.3,
+   "cls": 0.175
+  },
+  {
+   "path": "/size-guide/",
+   "performance": 93,
+   "accessibility": 97,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 3.1,
+   "cls": 0.004
+  },
+  {
+   "path": "/story/",
+   "performance": 82,
+   "accessibility": 96,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 3.9,
+   "cls": 0.139
+  },
+  {
+   "path": "/support/",
+   "performance": 95,
+   "accessibility": 96,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 2.9,
+   "cls": 0.027
+  },
+  {
+   "path": "/terms/",
+   "performance": 100,
+   "accessibility": 96,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 1.5,
+   "cls": 0
+  },
+  {
+   "path": "/warranty/",
+   "performance": 99,
+   "accessibility": 96,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 1.6,
+   "cls": 0.021
+  },
+  {
+   "path": "/wear-the-work/",
+   "performance": 88,
+   "accessibility": 96,
+   "bestPractices": 100,
+   "seo": 69,
+   "lcp_s": 3.9,
+   "cls": 0.019
+  }
+ ]
+}

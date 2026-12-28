@@ -1,0 +1,670 @@
+{
+ "status": "ok",
+ "checkedAt": "2026-12-28T11:43:46.870Z",
+ "minutes": 10.4,
+ "tool": "unlighthouse",
+ "device": "mobile",
+ "pages": 59,
+ "limit": 60,
+ "average": {
+  "performance": 78,
+  "accessibility": 93,
+  "bestPractices": 77,
+  "seo": 90
+ },
+ "slowest": [
+  {
+   "path": "/alopecia-solution/",
+   "performance": 57,
+   "accessibility": 95,
+   "bestPractices": 77,
+   "seo": 100,
+   "lcp_s": 7.2,
+   "cls": 0.012
+  },
+  {
+   "path": "/blog/",
+   "performance": 62,
+   "accessibility": 96,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 11.1,
+   "cls": 0.189
+  },
+  {
+   "path": "/",
+   "performance": 63,
+   "accessibility": 91,
+   "bestPractices": 77,
+   "seo": 100,
+   "lcp_s": 5.8,
+   "cls": 0
+  },
+  {
+   "path": "/folliculitis/",
+   "performance": 66,
+   "accessibility": 95,
+   "bestPractices": 77,
+   "seo": 100,
+   "lcp_s": 8.6,
+   "cls": 0.003
+  },
+  {
+   "path": "/bury-st-edmuds/",
+   "performance": 68,
+   "accessibility": 91,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 9.3,
+   "cls": 0
+  }
+ ],
+ "seoProblems": [
+  {
+   "id": "meta-description",
+   "title": "Document does not have a meta description",
+   "pages": [
+    "/about-us/",
+    "/author/jack/",
+    "/before-and-afters/",
+    "/bishops-stortford/",
+    "/blog/",
+    "/boston/",
+    "/bury-st-edmuds/",
+    "/category/hair-loss-solutions/",
+    "/category/smp-correction-restoration/",
+    "/category/smp-training-education/",
+    "/category/the-smp-edit/",
+    "/colchester/",
+    "/contact-us/",
+    "/elementskit-content/dynamic-content-widget-2c64ce3-48cf75b/",
+    "/elementskit-content/dynamic-content-widget-2c64ce3-887199c/",
+    "/elementskit-content/dynamic-content-widget-2c64ce3-926b1d2/",
+    "/elementskit-content/dynamic-content-widget-2c64ce3-f47228d/",
+    "/elementskit-content/dynamic-content-widget-7413c31-20e3429/",
+    "/elementskit-content/dynamic-content-widget-7413c31-9211b4f/",
+    "/elementskit-content/dynamic-content-widget-7413c31-96ad356/",
+    "/essex/",
+    "/failed-hair-transplant/",
+    "/faqs/",
+    "/felixstowe/",
+    "/great-yarmouth/",
+    "/lesion-removal/",
+    "/lincolnshire/",
+    "/norfolk-fut/",
+    "/norwich/",
+    "/prices-payment/",
+    "/scalp-micropigmentation-scotland/",
+    "/scotland/",
+    "/services/",
+    "/smp-ambassadors/",
+    "/smp-birmingham/",
+    "/smp-cambridge/",
+    "/smp-for-failed-fue/"
+   ]
+  },
+  {
+   "id": "crawlable-anchors",
+   "title": "Links are not crawlable",
+   "pages": [
+    "/causes-of-thinning-hair/",
+    "/emotional-impact-of-hair-loss/",
+    "/failed-hair-transplant-smp/",
+    "/fue-fut-hair-transplant-scars/",
+    "/hair-tattoo-vs-wigs-could-scalp-micropigmentation-be-the-right-wig-alternative/",
+    "/laser-removal-for-smp-what-to-know-before-choosing-scalp-micropigmentation/",
+    "/male-pattern-baldness-treatment-smp-vs-hair-transplants-and-other-options/",
+    "/privacy-policy/",
+    "/scalp-micropigmentation-for-alopecia-what-smp-can-and-cannot-do/",
+    "/scalp-micropigmentation-for-women-the-2026-guide-to-thinning-hair-and-natural-density/"
+   ]
+  },
+  {
+   "id": "is-crawlable",
+   "title": "Page is blocked from indexing",
+   "pages": [
+    "/elementskit-content/dynamic-content-widget-2c64ce3-48cf75b/",
+    "/elementskit-content/dynamic-content-widget-2c64ce3-887199c/",
+    "/elementskit-content/dynamic-content-widget-2c64ce3-926b1d2/",
+    "/elementskit-content/dynamic-content-widget-2c64ce3-f47228d/",
+    "/elementskit-content/dynamic-content-widget-7413c31-20e3429/",
+    "/elementskit-content/dynamic-content-widget-7413c31-9211b4f/",
+    "/elementskit-content/dynamic-content-widget-7413c31-96ad356/"
+   ]
+  }
+ ],
+ "broken": [],
+ "routes": [
+  {
+   "path": "/",
+   "performance": 63,
+   "accessibility": 91,
+   "bestPractices": 77,
+   "seo": 100,
+   "lcp_s": 5.8,
+   "cls": 0
+  },
+  {
+   "path": "/about-us/",
+   "performance": 86,
+   "accessibility": 90,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 3.2,
+   "cls": 0
+  },
+  {
+   "path": "/alopecia-solution/",
+   "performance": 57,
+   "accessibility": 95,
+   "bestPractices": 77,
+   "seo": 100,
+   "lcp_s": 7.2,
+   "cls": 0.012
+  },
+  {
+   "path": "/author/jack/",
+   "performance": 80,
+   "accessibility": 96,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 4.6,
+   "cls": 0
+  },
+  {
+   "path": "/before-and-afters/",
+   "performance": 71,
+   "accessibility": 100,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 8.2,
+   "cls": 0
+  },
+  {
+   "path": "/bishops-stortford/",
+   "performance": 72,
+   "accessibility": 91,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 6.7,
+   "cls": 0
+  },
+  {
+   "path": "/blog/",
+   "performance": 62,
+   "accessibility": 96,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 11.1,
+   "cls": 0.189
+  },
+  {
+   "path": "/boston/",
+   "performance": 71,
+   "accessibility": 90,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 11.8,
+   "cls": 0
+  },
+  {
+   "path": "/bury-st-edmuds/",
+   "performance": 68,
+   "accessibility": 91,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 9.3,
+   "cls": 0
+  },
+  {
+   "path": "/category/hair-loss-solutions/",
+   "performance": 78,
+   "accessibility": 96,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 5,
+   "cls": 0
+  },
+  {
+   "path": "/category/smp-correction-restoration/",
+   "performance": 76,
+   "accessibility": 96,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 5.3,
+   "cls": 0
+  },
+  {
+   "path": "/category/smp-training-education/",
+   "performance": 75,
+   "accessibility": 96,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 5.9,
+   "cls": 0
+  },
+  {
+   "path": "/category/the-smp-edit/",
+   "performance": 78,
+   "accessibility": 96,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 4.9,
+   "cls": 0
+  },
+  {
+   "path": "/causes-of-thinning-hair/",
+   "performance": 92,
+   "accessibility": 97,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 2.7,
+   "cls": 0
+  },
+  {
+   "path": "/colchester/",
+   "performance": 70,
+   "accessibility": 91,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 7.3,
+   "cls": 0
+  },
+  {
+   "path": "/contact-us/",
+   "performance": 87,
+   "accessibility": 89,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 2.9,
+   "cls": 0
+  },
+  {
+   "path": "/coping-with-trichotillomania/",
+   "performance": 69,
+   "accessibility": 95,
+   "bestPractices": 77,
+   "seo": 100,
+   "lcp_s": 10.1,
+   "cls": 0.003
+  },
+  {
+   "path": "/disguising-scalp-scars/",
+   "performance": 84,
+   "accessibility": 95,
+   "bestPractices": 77,
+   "seo": 100,
+   "lcp_s": 3.3,
+   "cls": 0.004
+  },
+  {
+   "path": "/elementskit-content/dynamic-content-widget-2c64ce3-48cf75b/",
+   "performance": 87,
+   "accessibility": 91,
+   "bestPractices": 77,
+   "seo": 58,
+   "lcp_s": 3.2,
+   "cls": 0
+  },
+  {
+   "path": "/elementskit-content/dynamic-content-widget-2c64ce3-887199c/",
+   "performance": 92,
+   "accessibility": 91,
+   "bestPractices": 77,
+   "seo": 58,
+   "lcp_s": 2.7,
+   "cls": 0
+  },
+  {
+   "path": "/elementskit-content/dynamic-content-widget-2c64ce3-926b1d2/",
+   "performance": 94,
+   "accessibility": 96,
+   "bestPractices": 77,
+   "seo": 58,
+   "lcp_s": 2.5,
+   "cls": 0
+  },
+  {
+   "path": "/elementskit-content/dynamic-content-widget-2c64ce3-f47228d/",
+   "performance": 88,
+   "accessibility": 85,
+   "bestPractices": 77,
+   "seo": 58,
+   "lcp_s": 3.1,
+   "cls": 0
+  },
+  {
+   "path": "/elementskit-content/dynamic-content-widget-7413c31-20e3429/",
+   "performance": 94,
+   "accessibility": 85,
+   "bestPractices": 77,
+   "seo": 58,
+   "lcp_s": 2.5,
+   "cls": 0
+  },
+  {
+   "path": "/elementskit-content/dynamic-content-widget-7413c31-9211b4f/",
+   "performance": 94,
+   "accessibility": 81,
+   "bestPractices": 77,
+   "seo": 58,
+   "lcp_s": 2.5,
+   "cls": 0
+  },
+  {
+   "path": "/elementskit-content/dynamic-content-widget-7413c31-96ad356/",
+   "performance": 94,
+   "accessibility": 91,
+   "bestPractices": 77,
+   "seo": 58,
+   "lcp_s": 2.5,
+   "cls": 0
+  },
+  {
+   "path": "/emotional-impact-of-hair-loss/",
+   "performance": 75,
+   "accessibility": 97,
+   "bestPractices": 73,
+   "seo": 92,
+   "lcp_s": 5.7,
+   "cls": 0
+  },
+  {
+   "path": "/essex/",
+   "performance": 72,
+   "accessibility": 90,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 7.3,
+   "cls": 0
+  },
+  {
+   "path": "/facial-micropigmentation/",
+   "performance": 81,
+   "accessibility": 95,
+   "bestPractices": 77,
+   "seo": 100,
+   "lcp_s": 3.3,
+   "cls": 0.005
+  },
+  {
+   "path": "/failed-hair-transplant-smp/",
+   "performance": 71,
+   "accessibility": 97,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 8.2,
+   "cls": 0
+  },
+  {
+   "path": "/failed-hair-transplant/",
+   "performance": 79,
+   "accessibility": 91,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 4.7,
+   "cls": 0
+  },
+  {
+   "path": "/faqs/",
+   "performance": 71,
+   "accessibility": 95,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 9,
+   "cls": 0
+  },
+  {
+   "path": "/felixstowe/",
+   "performance": 68,
+   "accessibility": 91,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 7.4,
+   "cls": 0
+  },
+  {
+   "path": "/folliculitis/",
+   "performance": 66,
+   "accessibility": 95,
+   "bestPractices": 77,
+   "seo": 100,
+   "lcp_s": 8.6,
+   "cls": 0.003
+  },
+  {
+   "path": "/fue-fut-hair-transplant-scars/",
+   "performance": 76,
+   "accessibility": 97,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 5.4,
+   "cls": 0
+  },
+  {
+   "path": "/great-yarmouth/",
+   "performance": 75,
+   "accessibility": 91,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 5.7,
+   "cls": 0
+  },
+  {
+   "path": "/hair-tattoo-vs-wigs-could-scalp-micropigmentation-be-the-right-wig-alternative/",
+   "performance": 71,
+   "accessibility": 97,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 9,
+   "cls": 0
+  },
+  {
+   "path": "/laser-removal-for-smp-what-to-know-before-choosing-scalp-micropigmentation/",
+   "performance": 72,
+   "accessibility": 97,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 7.6,
+   "cls": 0
+  },
+  {
+   "path": "/laser-removal/",
+   "performance": 86,
+   "accessibility": 92,
+   "bestPractices": 77,
+   "seo": 100,
+   "lcp_s": 3.3,
+   "cls": 0
+  },
+  {
+   "path": "/lesion-removal/",
+   "performance": 78,
+   "accessibility": 94,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 4.9,
+   "cls": 0
+  },
+  {
+   "path": "/lincolnshire/",
+   "performance": 76,
+   "accessibility": 90,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 5,
+   "cls": 0
+  },
+  {
+   "path": "/male-pattern-baldness-treatment-smp-vs-hair-transplants-and-other-options/",
+   "performance": 80,
+   "accessibility": 97,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 4.5,
+   "cls": 0
+  },
+  {
+   "path": "/male-pattern-baldness-treatment/",
+   "performance": 79,
+   "accessibility": 92,
+   "bestPractices": 77,
+   "seo": 100,
+   "lcp_s": 3.6,
+   "cls": 0
+  },
+  {
+   "path": "/medical-hair-loss/",
+   "performance": 85,
+   "accessibility": 95,
+   "bestPractices": 77,
+   "seo": 100,
+   "lcp_s": 3.2,
+   "cls": 0.005
+  },
+  {
+   "path": "/non-surgical-hair-transplants/",
+   "performance": 83,
+   "accessibility": 95,
+   "bestPractices": 77,
+   "seo": 100,
+   "lcp_s": 3.2,
+   "cls": 0
+  },
+  {
+   "path": "/norfolk-fut/",
+   "performance": 84,
+   "accessibility": 92,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 3.3,
+   "cls": 0
+  },
+  {
+   "path": "/norwich/",
+   "performance": 72,
+   "accessibility": 90,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 6.2,
+   "cls": 0
+  },
+  {
+   "path": "/prices-payment/",
+   "performance": 86,
+   "accessibility": 92,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 3.2,
+   "cls": 0
+  },
+  {
+   "path": "/privacy-policy/",
+   "performance": 95,
+   "accessibility": 100,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 2.4,
+   "cls": 0.004
+  },
+  {
+   "path": "/scalp-micropigmentation-for-alopecia-what-smp-can-and-cannot-do/",
+   "performance": 71,
+   "accessibility": 97,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 8.1,
+   "cls": 0
+  },
+  {
+   "path": "/scalp-micropigmentation-for-thinning-hair/",
+   "performance": 84,
+   "accessibility": 95,
+   "bestPractices": 77,
+   "seo": 100,
+   "lcp_s": 3.3,
+   "cls": 0
+  },
+  {
+   "path": "/scalp-micropigmentation-for-women-the-2026-guide-to-thinning-hair-and-natural-density/",
+   "performance": 92,
+   "accessibility": 97,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 2.7,
+   "cls": 0
+  },
+  {
+   "path": "/scalp-micropigmentation-scotland/",
+   "performance": 71,
+   "accessibility": 100,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 9.9,
+   "cls": 0
+  },
+  {
+   "path": "/scotland/",
+   "performance": 74,
+   "accessibility": 90,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 5.8,
+   "cls": 0
+  },
+  {
+   "path": "/services/",
+   "performance": 70,
+   "accessibility": 98,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 8,
+   "cls": 0
+  },
+  {
+   "path": "/smp-ambassadors/",
+   "performance": 71,
+   "accessibility": 94,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 9.1,
+   "cls": 0
+  },
+  {
+   "path": "/smp-birmingham/",
+   "performance": 85,
+   "accessibility": 92,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 3.2,
+   "cls": 0
+  },
+  {
+   "path": "/smp-cambridge/",
+   "performance": 77,
+   "accessibility": 92,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 3.2,
+   "cls": 0.17
+  },
+  {
+   "path": "/smp-for-failed-fue/",
+   "performance": 82,
+   "accessibility": 92,
+   "bestPractices": 77,
+   "seo": 92,
+   "lcp_s": 3.2,
+   "cls": 0
+  },
+  {
+   "path": "/smp-for-women/",
+   "performance": 85,
+   "accessibility": 95,
+   "bestPractices": 77,
+   "seo": 100,
+   "lcp_s": 3.2,
+   "cls": 0
+  }
+ ]
+}
