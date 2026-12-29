@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "checkedAt": "2026-12-29T13:27:33.634Z",
+ "checkedAt": "2026-12-29T14:54:30.507Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
@@ -151,13 +151,13 @@
    "status": 200,
    "headers": {
     "hsts": false,
-    "csp": true,
-    "nosniff": true,
-    "frame": true,
-    "referrer": true
+    "csp": false,
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
    },
-   "server": "nginx/1.31.9",
-   "httpsRedirect": false,
+   "server": "LiteSpeed",
+   "httpsRedirect": true,
    "robots": 200,
    "sitemap": 200,
    "xRobots": ""
