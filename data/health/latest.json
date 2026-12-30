@@ -1,59 +1,65 @@
 {
  "date": "2026-12-30",
- "checkedAt": "2026-12-30T12:44:38.057Z",
+ "checkedAt": "2026-12-30T13:04:57.608Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
-    "error": "Timed out"
+    "validTo": "2027-02-02T11:30:00.000Z",
+    "daysLeft": 33,
+    "issuer": "Let's Encrypt"
    },
-   "status": 0,
+   "status": 200,
    "headers": {
-    "hsts": false,
-    "csp": false,
-    "nosniff": false,
-    "frame": false,
-    "referrer": false
+    "hsts": true,
+    "csp": true,
+    "nosniff": true,
+    "frame": true,
+    "referrer": true
    },
-   "server": "",
-   "httpsRedirect": false,
-   "robots": 0,
-   "sitemap": 0,
+   "server": "LiteSpeed",
+   "httpsRedirect": true,
+   "robots": 200,
+   "sitemap": 200,
    "xRobots": ""
   },
   "foundry": {
    "ssl": {
-    "error": "ETIMEDOUT"
+    "validTo": "2027-02-04T12:52:22.000Z",
+    "daysLeft": 35,
+    "issuer": "Let's Encrypt"
    },
-   "status": 0,
+   "status": 200,
    "headers": {
     "hsts": false,
-    "csp": false,
-    "nosniff": false,
-    "frame": false,
-    "referrer": false
+    "csp": true,
+    "nosniff": true,
+    "frame": true,
+    "referrer": true
    },
-   "server": "",
-   "httpsRedirect": false,
-   "robots": 0,
-   "sitemap": 0,
-   "xRobots": ""
+   "server": "hcdn",
+   "httpsRedirect": true,
+   "robots": 200,
+   "sitemap": 200,
+   "xRobots": "noindex, nofollow"
   },
   "puure-digital": {
    "ssl": {
-    "error": "Timed out"
+    "validTo": "2027-03-03T11:58:26.000Z",
+    "daysLeft": 62,
+    "issuer": "Let's Encrypt"
    },
-   "status": 0,
+   "status": 200,
    "headers": {
     "hsts": false,
-    "csp": false,
+    "csp": true,
     "nosniff": false,
     "frame": false,
     "referrer": false
    },
-   "server": "",
-   "httpsRedirect": false,
-   "robots": 0,
-   "sitemap": 0,
+   "server": "LiteSpeed",
+   "httpsRedirect": true,
+   "robots": 200,
+   "sitemap": 200,
    "xRobots": ""
   },
   "beams-braces": {
@@ -62,18 +68,18 @@
     "daysLeft": 66,
     "issuer": "Google Trust Services"
    },
-   "status": 403,
+   "status": 200,
    "headers": {
     "hsts": false,
-    "csp": false,
+    "csp": true,
     "nosniff": false,
-    "frame": true,
+    "frame": false,
     "referrer": false
    },
    "server": "cloudflare",
    "httpsRedirect": true,
    "robots": 200,
-   "sitemap": 403,
+   "sitemap": 200,
    "xRobots": ""
   },
   "gilson-bailey": {
@@ -98,20 +104,22 @@
   },
   "tardis-networks": {
    "ssl": {
-    "error": "Timed out"
+    "validTo": "2027-02-22T12:30:05.000Z",
+    "daysLeft": 53,
+    "issuer": "Let's Encrypt"
    },
-   "status": 0,
+   "status": 200,
    "headers": {
-    "hsts": false,
-    "csp": false,
-    "nosniff": false,
-    "frame": false,
-    "referrer": false
+    "hsts": true,
+    "csp": true,
+    "nosniff": true,
+    "frame": true,
+    "referrer": true
    },
-   "server": "",
-   "httpsRedirect": false,
-   "robots": 0,
-   "sitemap": 0,
+   "server": "LiteSpeed",
+   "httpsRedirect": true,
+   "robots": 404,
+   "sitemap": 404,
    "xRobots": ""
   },
   "comsure": {
@@ -120,7 +128,7 @@
     "daysLeft": 42,
     "issuer": "Let's Encrypt"
    },
-   "status": 403,
+   "status": 200,
    "headers": {
     "hsts": false,
     "csp": false,
@@ -128,10 +136,10 @@
     "frame": false,
     "referrer": false
    },
-   "server": "nginx",
+   "server": "nginx/1.30.7",
    "httpsRedirect": false,
-   "robots": 403,
-   "sitemap": 403,
+   "robots": 200,
+   "sitemap": 404,
    "xRobots": ""
   },
   "scalperfection": {
@@ -156,56 +164,62 @@
   },
   "simply-smp": {
    "ssl": {
-    "error": "ETIMEDOUT"
+    "validTo": "2027-03-25T17:09:04.000Z",
+    "daysLeft": 85,
+    "issuer": "Let's Encrypt"
    },
-   "status": 0,
+   "status": 200,
    "headers": {
     "hsts": false,
-    "csp": false,
+    "csp": true,
     "nosniff": false,
     "frame": false,
     "referrer": false
    },
-   "server": "",
-   "httpsRedirect": false,
-   "robots": 0,
-   "sitemap": 0,
+   "server": "hcdn",
+   "httpsRedirect": true,
+   "robots": 200,
+   "sitemap": 200,
    "xRobots": ""
   },
   "watmores": {
    "ssl": {
-    "error": "ETIMEDOUT"
+    "validTo": "2027-03-14T10:45:31.000Z",
+    "daysLeft": 73,
+    "issuer": "Let's Encrypt"
    },
-   "status": 0,
+   "status": 200,
    "headers": {
     "hsts": false,
-    "csp": false,
+    "csp": true,
     "nosniff": false,
     "frame": false,
     "referrer": false
    },
-   "server": "",
-   "httpsRedirect": false,
-   "robots": 0,
-   "sitemap": 0,
+   "server": "hcdn",
+   "httpsRedirect": true,
+   "robots": 200,
+   "sitemap": 200,
    "xRobots": ""
   },
   "foundry-live": {
    "ssl": {
-    "error": "Timed out"
+    "validTo": "2027-02-22T17:29:08.000Z",
+    "daysLeft": 54,
+    "issuer": "Let's Encrypt"
    },
-   "status": 0,
+   "status": 200,
    "headers": {
-    "hsts": false,
-    "csp": false,
-    "nosniff": false,
-    "frame": false,
-    "referrer": false
+    "hsts": true,
+    "csp": true,
+    "nosniff": true,
+    "frame": true,
+    "referrer": true
    },
-   "server": "",
-   "httpsRedirect": false,
-   "robots": 0,
-   "sitemap": 0,
+   "server": "LiteSpeed",
+   "httpsRedirect": true,
+   "robots": 200,
+   "sitemap": 200,
    "xRobots": ""
   }
  }
