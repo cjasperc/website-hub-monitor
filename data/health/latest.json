@@ -1,6 +1,6 @@
 {
- "date": "2026-12-29",
- "checkedAt": "2026-12-29T14:54:30.507Z",
+ "date": "2026-12-30",
+ "checkedAt": "2026-12-30T02:59:00.154Z",
  "sites": {
   "payroll-protect": {
    "ssl": {
@@ -70,11 +70,11 @@
    },
    "status": 200,
    "headers": {
-    "hsts": true,
+    "hsts": false,
     "csp": true,
-    "nosniff": true,
-    "frame": true,
-    "referrer": true
+    "nosniff": false,
+    "frame": false,
+    "referrer": false
    },
    "server": "cloudflare",
    "httpsRedirect": true,
@@ -85,7 +85,7 @@
   "gilson-bailey": {
    "ssl": {
     "validTo": "2027-02-03T17:00:06.000Z",
-    "daysLeft": 36,
+    "daysLeft": 35,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -125,7 +125,7 @@
   "comsure": {
    "ssl": {
     "validTo": "2027-02-10T23:39:58.000Z",
-    "daysLeft": 43,
+    "daysLeft": 42,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -145,7 +145,7 @@
   "scalperfection": {
    "ssl": {
     "validTo": "2027-02-05T16:40:03.000Z",
-    "daysLeft": 38,
+    "daysLeft": 37,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -165,7 +165,7 @@
   "simply-smp": {
    "ssl": {
     "validTo": "2027-03-25T17:09:04.000Z",
-    "daysLeft": 86,
+    "daysLeft": 85,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
@@ -205,7 +205,7 @@
   "foundry-live": {
    "ssl": {
     "validTo": "2027-02-22T17:29:08.000Z",
-    "daysLeft": 55,
+    "daysLeft": 54,
     "issuer": "Let's Encrypt"
    },
    "status": 200,
