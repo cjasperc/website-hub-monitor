@@ -2,11 +2,12 @@
  "date": "2026-12-30",
  "sites": {
   "payroll-protect": {
-   "checks": 5,
-   "up": 2,
+   "checks": 6,
+   "up": 3,
    "ms": [
     771,
-    543
+    543,
+    596
    ],
    "fails": [
     {
@@ -27,11 +28,12 @@
    ]
   },
   "foundry": {
-   "checks": 5,
-   "up": 2,
+   "checks": 6,
+   "up": 3,
    "ms": [
     347,
-    269
+    269,
+    194
    ],
    "fails": [
     {
@@ -52,11 +54,12 @@
    ]
   },
   "puure-digital": {
-   "checks": 5,
-   "up": 2,
+   "checks": 6,
+   "up": 3,
    "ms": [
     556,
-    512
+    512,
+    416
    ],
    "fails": [
     {
@@ -77,11 +80,12 @@
    ]
   },
   "beams-braces": {
-   "checks": 5,
-   "up": 2,
+   "checks": 6,
+   "up": 3,
    "ms": [
     894,
-    332
+    332,
+    679
    ],
    "fails": [
     {
@@ -102,23 +106,25 @@
    ]
   },
   "gilson-bailey": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     657,
     754,
     1285,
     1221,
-    5331
+    5331,
+    573
    ],
    "fails": []
   },
   "tardis-networks": {
-   "checks": 5,
-   "up": 2,
+   "checks": 6,
+   "up": 3,
    "ms": [
     797,
-    516
+    516,
+    606
    ],
    "fails": [
     {
@@ -139,11 +145,12 @@
    ]
   },
   "comsure": {
-   "checks": 5,
-   "up": 2,
+   "checks": 6,
+   "up": 3,
    "ms": [
     1118,
-    1869
+    1869,
+    550
    ],
    "fails": [
     {
@@ -164,23 +171,25 @@
    ]
   },
   "scalperfection": {
-   "checks": 5,
-   "up": 5,
+   "checks": 6,
+   "up": 6,
    "ms": [
     837,
     949,
     1278,
     610,
-    600
+    600,
+    479
    ],
    "fails": []
   },
   "simply-smp": {
-   "checks": 5,
-   "up": 2,
+   "checks": 6,
+   "up": 3,
    "ms": [
     743,
-    290
+    290,
+    372
    ],
    "fails": [
     {
@@ -201,11 +210,12 @@
    ]
   },
   "watmores": {
-   "checks": 5,
-   "up": 2,
+   "checks": 6,
+   "up": 3,
    "ms": [
     860,
-    277
+    277,
+    347
    ],
    "fails": [
     {
@@ -226,11 +236,12 @@
    ]
   },
   "foundry-live": {
-   "checks": 5,
-   "up": 2,
+   "checks": 6,
+   "up": 3,
    "ms": [
     1112,
-    513
+    513,
+    647
    ],
    "fails": [
     {
