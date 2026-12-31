@@ -2,17 +2,18 @@
  "date": "2026-12-31",
  "sites": {
   "payroll-protect": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     602,
     530,
-    834
+    834,
+    654
    ],
    "fails": []
   },
   "foundry": {
-   "checks": 3,
+   "checks": 4,
    "up": 2,
    "ms": [
     289,
@@ -23,96 +24,110 @@
      "at": "2026-12-31T11:49:51.667Z",
      "status": 403,
      "error": "HTTP 403"
+    },
+    {
+     "at": "2026-12-31T12:59:37.421Z",
+     "status": 403,
+     "error": "HTTP 403"
     }
    ]
   },
   "puure-digital": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     853,
     531,
-    640
+    640,
+    550
    ],
    "fails": []
   },
   "beams-braces": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     1076,
     789,
-    927
+    927,
+    304
    ],
    "fails": []
   },
   "gilson-bailey": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     1226,
     667,
-    2080
+    2080,
+    3422
    ],
    "fails": []
   },
   "tardis-networks": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     936,
     598,
-    701
+    701,
+    679
    ],
    "fails": []
   },
   "comsure": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     1474,
     584,
-    955
+    955,
+    697
    ],
    "fails": []
   },
   "scalperfection": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     1140,
     625,
-    1030
+    1030,
+    760
    ],
    "fails": []
   },
   "simply-smp": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     1159,
     919,
-    879
+    879,
+    493
    ],
    "fails": []
   },
   "watmores": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     1126,
     853,
-    938
+    938,
+    488
    ],
    "fails": []
   },
   "foundry-live": {
-   "checks": 3,
-   "up": 3,
+   "checks": 4,
+   "up": 4,
    "ms": [
     1486,
     840,
-    1239
+    1239,
+    816
    ],
    "fails": []
   }
