@@ -1,0 +1,97 @@
+{
+ "date": "2027-01-02",
+ "sites": {
+  "payroll-protect": {
+   "checks": 1,
+   "up": 1,
+   "ms": [
+    671
+   ],
+   "fails": []
+  },
+  "foundry": {
+   "checks": 1,
+   "up": 0,
+   "ms": [],
+   "fails": [
+    {
+     "at": "2027-01-02T02:45:03.639Z",
+     "status": 403,
+     "error": "HTTP 403"
+    }
+   ]
+  },
+  "puure-digital": {
+   "checks": 1,
+   "up": 1,
+   "ms": [
+    607
+   ],
+   "fails": []
+  },
+  "beams-braces": {
+   "checks": 1,
+   "up": 1,
+   "ms": [
+    902
+   ],
+   "fails": []
+  },
+  "gilson-bailey": {
+   "checks": 1,
+   "up": 1,
+   "ms": [
+    1105
+   ],
+   "fails": []
+  },
+  "tardis-networks": {
+   "checks": 1,
+   "up": 1,
+   "ms": [
+    681
+   ],
+   "fails": []
+  },
+  "comsure": {
+   "checks": 1,
+   "up": 1,
+   "ms": [
+    749
+   ],
+   "fails": []
+  },
+  "scalperfection": {
+   "checks": 1,
+   "up": 1,
+   "ms": [
+    916
+   ],
+   "fails": []
+  },
+  "simply-smp": {
+   "checks": 1,
+   "up": 1,
+   "ms": [
+    831
+   ],
+   "fails": []
+  },
+  "watmores": {
+   "checks": 1,
+   "up": 1,
+   "ms": [
+    881
+   ],
+   "fails": []
+  },
+  "foundry-live": {
+   "checks": 1,
+   "up": 1,
+   "ms": [
+    1191
+   ],
+   "fails": []
+  }
+ }
+}
