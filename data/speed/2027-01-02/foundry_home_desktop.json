@@ -1,0 +1,12 @@
+{
+ "siteId": "foundry",
+ "site": "Foundry",
+ "page": "Home (staging)",
+ "pageKey": "home",
+ "url": "https://sienna-camel-377697.hostingersite.com/",
+ "device": "desktop",
+ "request": null,
+ "status": "error",
+ "checkedAt": "2027-01-02T02:48:39.811Z",
+ "note": "Runtime error encountered: Lighthouse was unable to reliably load the page you requested. Make sure you are testing the correct URL and that the server is properly responding to all requests. (Status code: 403)"
+}
